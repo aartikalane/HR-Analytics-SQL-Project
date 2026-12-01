@@ -25,7 +25,7 @@ The HR dataset contains employee demographic, employment, performance, compensat
 
 - SQL Queries
 - Data Aggregation (SUM, AVG, COUNT) 
-- Grouping and Filtering (GROUP BY, HAVING)
+- Grouping and Filtering (GROUP BY, ORDER BY)
 - Sorting and Ranking 
 - Subqueries and CTEs
 - Window Functions
@@ -209,15 +209,150 @@ ORDER BY Employees_Left DESC;
 Identifies departments with the greatest employee turnover.
 
 
-__13) Does overtime increase attrition?__
+__13) What is the average job satisfaction score by department?__
 
 SELECT 
-   Overtime,
-   COUNT(*) AS Employees_Left
+   Department,
+   ROUND(AVG(Job_Satisfaction),2) AS Avg_Job_Satisfaction
 FROM [HR Analytics]
-WHERE Employment_Status='Terminated'
-GROUP BY Overtime;
+GROUP BY Department
+ORDER BY Avg_Job_Satisfaction DESC;
 
-<img width="382" height="169" alt="image" src="https://github.com/user-attachments/assets/227c5938-33fb-40c0-bcd5-5907b65fb4f0" />
+<img width="373" height="267" alt="image" src="https://github.com/user-attachments/assets/561b7085-680e-4156-9002-b7a56d245671" />
 
-Helps determine whether overtime contributes to employee turnover.
+Identifies departments with happier employees. 
+
+
+__14) Which top 10 employees have worked for more than 10 years?__
+
+SELECT TOP 10
+  Employee_ID,
+  Employee_Name,
+  Years_at_Company
+FROM [HR Analytics]
+WHERE Years_at_Company > 10;
+
+<img width="507" height="367" alt="image" src="https://github.com/user-attachments/assets/2430e0de-d37b-4c3b-bde7-a1144ce15061" />
+
+Highlights longest serving employees.
+
+
+__15) Which locations have the most employees?__
+
+SELECT 
+  Work_Location,
+  COUNT(*) AS Employee_Count
+FROM [HR Analytics]
+GROUP BY Work_Location
+ORDER BY Employee_Count DESC;
+
+<img width="395" height="247" alt="image" src="https://github.com/user-attachments/assets/610f0bb2-492a-407b-89cc-e59eea9b5c2b" />
+
+Shows workforce distribution across locations.
+
+
+__16) How many employees were hired each year?__
+
+SELECT 
+   YEAR(Joining_Date) AS Hire_Year,
+       COUNT(*) AS Employees_Hired
+FROM [HR Analytics]
+GROUP BY YEAR(Joining_Date)
+ORDER BY Hire_Year;
+
+<img width="372" height="251" alt="image" src="https://github.com/user-attachments/assets/52e05220-6769-4b94-92f9-5617fd0813d7" />
+<img width="367" height="382" alt="image" src="https://github.com/user-attachments/assets/d92b8863-6b31-44a7-beab-0e4c722983ab" />
+
+Helps identify recruitment trends over time. 
+
+
+__17) Which top 10 employees receive salaries above the company average?__
+
+SELECT TOP 10
+       Employee_Name,
+       Department,
+       Salary_Pounds
+FROM [HR Analytics]
+WHERE Salary_Pounds >
+(
+    SELECT AVG(Salary_Pounds)
+    FROM [HR Analytics]
+);
+
+<img width="482" height="373" alt="image" src="https://github.com/user-attachments/assets/93201c56-830d-48cb-b1c4-98b9cce4fbff" />
+
+Identifies employees earning above the organizational average.
+
+
+__18) Rank employees by salary Top 10__
+
+SELECT TOP 10
+       Employee_Name,
+       Department,
+       Salary_Pounds,
+       RANK() OVER(ORDER BY Salary_Pounds DESC) AS Salary_Rank
+FROM [HR Analytics];
+
+<img width="579" height="379" alt="image" src="https://github.com/user-attachments/assets/a287ad8c-62d9-494a-810f-7c75108132ad" />
+
+Provide salary rankings across the organization. 
+
+
+__19) Which department invests the most in employee training?__
+
+SELECT 
+    Department,
+    SUM(Training_Hours) AS Total_Training_Hours
+FROM [HR Analytics]
+GROUP BY Department
+ORDER BY Total_Training_Hours DESC;
+
+<img width="395" height="281" alt="image" src="https://github.com/user-attachments/assets/f257d5c2-98a3-4dc1-a722-3b6cfb755c06" />
+
+Identifies departments with the highest focus on employee development.
+
+
+__20) What is the retention rate by department?__
+
+SELECT
+    Department,
+    COUNT(CASE WHEN Employment_Status = 'Active' THEN 1 END) AS Retained_Employees,
+    COUNT(*) AS Total_Employees,
+    ROUND(COUNT(CASE WHEN Employment_Status = 'Active' THEN 1 END) * 100.0 / COUNT(*),2) AS Retention_Rate_Percentage
+FROM [HR Analytics]
+GROUP BY Department
+ORDER BY Retention_Rate_Percentage DESC;
+
+<img width="831" height="270" alt="image" src="https://github.com/user-attachments/assets/d9c5097e-c2a4-4a16-b577-f97d4c7bb517" />
+
+Measures the percentage of employees retained within each department, helping identify areas with strong employee stability and potential retention challenges.
+
+
+
+## 5. Key Business Insights & Recommendation
+
+Based on the analysis, the following business insights were identified:
+1.	Employee distribution is relatively balanced across departments, with HR having the highest employee count (174) and Marketing the lowest (150). The small variation between departments suggests an evenly allocated workforce structure.
+2.	The organization maintains a nearly equal gender distribution, with males representing 50.3% of employees and females 49.7%, reflecting a well-balanced workforce.
+3.	Average salaries are relatively consistent across departments, ranging from £77,933 in Operations to £81,906 in HR, suggesting a balanced and equitable compensation structure throughout the organization.
+4.	HR recorded the highest average performance rating (3), while all other departments averaged 2, indicating generally consistent performance across the organization with HR leading overall.
+5.	Employee attrition was highest in HR and Operations (17 employees each) and lowest in Sales (11 employees), highlighting potential retention challenges in certain departments while Sales demonstrated the strongest employee retention.
+6.	Marketing, IT, Finance, and Operations achieved the highest average job satisfaction rating (3), while HR and Sales scored lower (2), indicating potential opportunities to improve employee satisfaction in those departments.
+7.	The company has a strong core of experienced employees, with the longest-serving staff members having 16 years of tenure and many others exceeding 10 years, indicating effective long-term employee retention.
+8.	Finance invested the most in employee development with 6,214 training hours, while Sales recorded the lowest at 5,493 hours. Overall, training hours are relatively balanced across departments, reflecting a company-wide commitment to workforce development.
+10.	Hiring trends remained relatively stable over the years, peaking in 2013 (78 hires) and 2019 (73 hires). The company demonstrates consistent recruitment efforts, with most years recording between 50 and 70 new hires, supporting steady workforce expansion.
+
+
+### Business Recommendations
+
+1.	Investigate the causes of attrition in HR and Operations by conducting exit interviews, employee surveys, and one-on-one feedback sessions to identify common concerns.
+2.	Increase training opportunities in Sales and Marketing, where total training hours are lower, to ensure employees receive adequate skill development and learning support.
+3.	Establish clear career progression paths and mentorship programs to improve employee engagement and retention.
+4.	Conduct employee satisfaction surveys and feedback sessions in HR and Sales to identify specific concerns affecting employee morale and engagement.
+5.	Analyze the practices of top-performing departments and replicate successful strategies across the organization.
+6.	Develop employee recognition and reward programs to retain top talent and encourage strong performance.
+
+
+## 6. Project Conclusion
+
+The HR Analytics project revealed valuable insights into workforce composition, employee performance, salary, gender diversity, training, retention and attrition. The analysis highlights the importance of employee development, workload management, and job satisfaction in driving organizational success. By leveraging these insights, management can make data-driven decisions to improve employee engagement, reduce turnover, and optimize overall workforce performance.
