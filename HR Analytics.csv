@@ -1,0 +1,1001 @@
+Employee_ID,Employee_Name,Gender,Age,Department,Job_Role,Education_Level,Salary_Pounds,Performance_Rating,Years_at_Company,Joining_Date,Termination_Date,Employment_Status,Overtime,Training_Hours,Job_Satisfaction,Work_Location,Manager_ID
+1001,Michael Wilson,Male,23,Marketing,Digital Marketing Manager,MBA,111482,1,10,3/3/2016,,Active,No,12,1,London,5007
+1002,Isabella Lewis,Male,54,Operations,Operations Manager,Master,117236,3,16,8/6/2010,,Active,Yes,58,2,Liverpool,5011
+1003,Alexander Wilson,Female,31,HR,HR Executive,Master,119131,3,9,7/20/2017,,Active,Yes,56,4,Leeds,5004
+1004,Grace Martin,Female,27,Operations,Operations Supervisor,Bachelor,49116,1,10,7/29/2016,,Active,Yes,59,3,London,5008
+1005,Mia Taylor,Male,46,Finance,Finance Manager,Master,67460,3,6,3/3/2020,,Active,Yes,48,2,Leeds,5008
+1006,Isabella Thomas,Male,51,IT,Senior Developer,Bachelor,70021,1,10,1/21/2016,3/25/2024,Terminated,No,35,3,London,5007
+1007,Daniel Jones,Female,35,Marketing,Marketing Analyst,Bachelor,72325,5,5,3/13/2021,,Active,No,57,5,Liverpool,5019
+1008,David Johnson,Female,45,HR,HR Manager,Bachelor,60969,4,13,2/7/2013,,Active,Yes,34,4,Leeds,5015
+1009,Isabella Jackson,Female,57,Sales,Sales Associate,Master,54621,3,1,4/4/2025,,Active,No,20,4,London,5009
+1010,Matthew Green,Male,54,Sales,Sales Executive,Bachelor,89009,2,2,1/10/2024,,Active,Yes,48,3,Liverpool,5001
+1011,Benjamin Brown,Male,45,Finance,Financial Analyst,MBA,103699,1,11,5/16/2015,,Active,Yes,18,4,Leeds,5006
+1012,James White,Female,55,Operations,Operations Analyst,MBA,88944,4,7,6/29/2019,7/15/2026,Terminated,No,17,2,Manchester,5003
+1013,Sophia Smith,Female,23,Operations,Operations Manager,MBA,47716,2,4,6/4/2022,,Active,Yes,12,3,London,5017
+1014,Michael Scott,Male,39,Marketing,Digital Marketing Manager,Master,71850,4,6,11/20/2020,,Active,No,22,1,London,5014
+1015,Sarah Wilson,Female,49,IT,Data Analyst,Master,84473,1,6,6/22/2020,,Active,Yes,22,2,Leeds,5015
+1016,David Walker,Male,49,HR,Recruitment Specialist,Bachelor,46630,5,10,3/31/2016,,Active,Yes,15,2,Manchester,5014
+1017,Alexander Smith,Female,52,HR,HR Executive,Master,99638,3,8,12/30/2018,11/3/2021,Terminated,No,54,5,Liverpool,5005
+1018,Isabella Johnson,Male,40,HR,Recruitment Specialist,Master,47492,1,15,4/25/2011,,Active,No,42,5,Manchester,5002
+1019,Sophia Clark,Male,33,Sales,Sales Executive,MBA,72271,5,3,5/7/2023,,Active,Yes,49,1,Liverpool,5019
+1020,Sophia Jackson,Female,38,HR,HR Executive,Bachelor,79321,4,1,1/8/2025,,Active,No,58,1,London,5015
+1021,Michael Martin,Male,26,Operations,Operations Manager,Bachelor,88434,3,12,10/13/2014,,Active,Yes,38,5,Birmingham,5020
+1022,Michael Jackson,Male,57,Finance,Financial Analyst,Bachelor,112512,2,2,11/17/2024,,Active,No,28,5,Manchester,5011
+1023,Sarah Brown,Male,38,Operations,Operations Supervisor,Master,76265,1,6,12/16/2020,,Active,Yes,31,2,Birmingham,5006
+1024,Emma Brown,Female,57,Marketing,Digital Marketing Manager,Bachelor,111511,1,7,8/5/2019,,Active,No,47,5,Manchester,5014
+1025,Sarah Martin,Male,24,Finance,Financial Analyst,MBA,72706,1,8,3/7/2018,,Active,No,59,5,Liverpool,5020
+1026,John Taylor,Male,37,HR,Recruitment Specialist,Master,93964,2,13,12/21/2013,,Active,No,20,1,Liverpool,5002
+1027,Sophia Thomas,Female,36,HR,HR Manager,MBA,65313,4,6,4/28/2020,,Active,No,27,1,Birmingham,5012
+1028,William Taylor,Female,56,Finance,Accountant,Master,45014,1,16,8/15/2010,,Active,No,32,3,Liverpool,5020
+1029,Charlotte Smith,Male,46,Operations,Operations Supervisor,MBA,65825,3,12,4/7/2014,,Active,No,14,3,Leeds,5011
+1030,Ethan Clark,Male,41,Operations,Operations Supervisor,Master,112667,2,10,12/8/2016,,Active,Yes,36,4,Manchester,5020
+1031,James Lewis,Female,47,Operations,Operations Supervisor,MBA,82237,4,16,1/4/2010,,Active,No,38,2,Leeds,5016
+1032,Grace Harris,Male,27,Finance,Financial Analyst,Bachelor,80687,2,5,7/24/2021,,Active,Yes,19,1,London,5008
+1033,Benjamin Anderson,Female,26,IT,System Administrator,Master,92383,2,7,4/19/2019,,Active,Yes,51,1,London,5014
+1034,Isabella Thomas,Male,33,Marketing,Marketing Specialist,Master,57477,4,5,8/14/2021,,Active,No,58,4,Leeds,5017
+1035,Emily Walker,Female,57,IT,Senior Developer,Bachelor,76347,5,13,7/27/2013,,Active,No,50,2,Birmingham,5015
+1036,Isabella Brown,Male,40,HR,HR Manager,Bachelor,70311,4,10,2/4/2016,,Active,Yes,55,2,London,5014
+1037,James Lewis,Female,43,Operations,Operations Analyst,MBA,42560,5,6,6/13/2020,,Active,No,40,1,Birmingham,5010
+1038,Sophia Hall,Female,48,Operations,Operations Manager,Master,97125,4,4,4/1/2022,,Active,Yes,34,3,Liverpool,5006
+1039,Alexander Scott,Female,30,Operations,Operations Supervisor,MBA,43552,1,5,12/24/2021,,Active,No,18,4,Manchester,5002
+1040,Ethan Clark,Female,46,Finance,Finance Manager,Master,73065,1,12,9/30/2014,,Active,No,11,5,London,5012
+1041,Sophia Anderson,Male,26,Marketing,Marketing Specialist,MBA,59973,2,16,11/26/2010,,Active,Yes,40,1,Leeds,5007
+1042,Emma Taylor,Female,38,Finance,Finance Manager,Bachelor,115849,1,13,10/6/2013,,Active,No,46,4,Liverpool,5007
+1043,Ava Green,Male,59,Marketing,Marketing Specialist,MBA,45383,3,2,1/26/2024,,Active,No,52,3,London,5017
+1044,Mia Walker,Female,22,IT,Software Engineer,Master,63086,5,6,12/29/2020,,Active,No,49,5,Liverpool,5015
+1045,David Jackson,Female,59,Finance,Finance Manager,Bachelor,100910,5,9,3/25/2017,,Active,No,31,1,Liverpool,5011
+1046,Ethan Jackson,Male,53,HR,Recruitment Specialist,MBA,76211,5,9,12/16/2017,,Active,Yes,43,2,London,5008
+1047,Emily Walker,Female,53,Operations,Operations Manager,Bachelor,78566,2,11,5/23/2015,,Active,No,54,2,Birmingham,5019
+1048,Isabella Harris,Female,52,Operations,Operations Analyst,MBA,99473,3,5,11/28/2021,,Active,No,26,2,London,5007
+1049,Olivia Anderson,Female,29,Marketing,Marketing Specialist,MBA,103464,3,4,1/7/2022,10/3/2030,Terminated,No,16,2,Birmingham,5008
+1050,Michael Jackson,Female,33,Finance,Financial Analyst,Bachelor,112529,3,16,4/26/2010,,Active,Yes,50,4,London,5001
+1051,Sarah Jackson,Female,52,IT,System Administrator,Bachelor,48564,4,7,11/18/2019,,Active,No,14,5,London,5005
+1052,Isabella Lewis,Male,58,Finance,Accountant,MBA,69581,5,15,11/29/2011,3/28/2014,Terminated,No,38,4,Birmingham,5019
+1053,Emma Anderson,Female,41,Operations,Operations Supervisor,Bachelor,74687,1,3,12/6/2023,,Active,Yes,25,2,Leeds,5003
+1054,Emily White,Male,22,IT,Data Analyst,Bachelor,77762,3,6,2/8/2020,,Active,No,14,2,Birmingham,5019
+1055,Michael Jackson,Male,49,Sales,Sales Executive,Bachelor,47816,2,4,3/20/2022,,Active,No,48,5,Birmingham,5015
+1056,William Young,Male,51,Marketing,Digital Marketing Manager,Master,97377,1,10,10/27/2016,,Active,Yes,37,3,Leeds,5009
+1057,Benjamin Scott,Male,27,HR,HR Manager,MBA,75325,5,1,2/14/2025,,Active,Yes,58,2,Liverpool,5017
+1058,Emily Brown,Female,39,HR,HR Executive,Master,93523,3,3,2/17/2023,,Active,No,52,1,Manchester,5011
+1059,Isabella Johnson,Female,53,Finance,Finance Manager,Bachelor,81224,3,2,11/10/2024,12/25/2034,Terminated,No,17,4,Leeds,5001
+1060,Grace Hall,Female,48,Sales,Sales Associate,Master,46764,2,12,3/17/2014,,Active,No,45,2,Birmingham,5015
+1061,Sophia Taylor,Female,29,Sales,Sales Manager,MBA,41792,5,2,2/18/2024,,Active,No,15,2,London,5015
+1062,William Lewis,Male,31,IT,System Administrator,Master,71946,4,1,1/27/2026,,Active,Yes,34,2,Leeds,5017
+1063,Matthew Jackson,Male,26,Finance,Financial Analyst,Master,79132,5,7,4/23/2019,,Active,No,19,4,Leeds,5016
+1064,Ethan Anderson,Female,43,Operations,Operations Supervisor,Bachelor,114946,4,4,3/10/2022,,Active,Yes,59,4,London,5011
+1065,Michael Hall,Female,46,IT,Data Analyst,Bachelor,105836,5,2,11/19/2024,,Active,No,16,4,London,5017
+1066,Michael Brown,Female,22,Marketing,Marketing Analyst,Master,84375,5,13,3/26/2013,,Active,No,51,1,Birmingham,5018
+1067,Emily King,Female,42,Marketing,Marketing Specialist,MBA,48968,2,1,2/13/2026,,Active,No,24,1,Liverpool,5004
+1068,John Johnson,Male,50,HR,HR Executive,Bachelor,78452,3,1,7/26/2025,,Active,No,37,2,Manchester,5017
+1069,David Green,Female,58,Marketing,Marketing Analyst,MBA,71566,4,12,1/15/2014,,Active,Yes,24,4,Birmingham,5015
+1070,Olivia Brown,Female,22,IT,System Administrator,Master,117014,3,10,6/14/2016,,Active,No,54,3,Liverpool,5010
+1071,Benjamin Martin,Male,46,IT,Senior Developer,MBA,78696,1,14,5/23/2012,,Active,No,27,1,Leeds,5002
+1072,Sophia Anderson,Female,40,HR,Recruitment Specialist,Master,57927,1,3,8/14/2023,,Active,Yes,29,4,London,5019
+1073,Charlotte Taylor,Female,30,Sales,Sales Executive,Bachelor,110701,3,10,8/14/2016,,Active,No,20,3,Liverpool,5010
+1074,Sophia Clark,Female,29,IT,Senior Developer,Bachelor,91717,1,15,9/9/2011,,Active,No,44,1,Liverpool,5012
+1075,Sophia Hall,Female,59,IT,Data Analyst,MBA,113584,3,2,4/27/2024,7/14/2026,Terminated,Yes,51,1,Liverpool,5010
+1076,Emily Wilson,Female,29,HR,HR Manager,Bachelor,110457,2,15,1/7/2011,6/6/2015,Terminated,No,39,3,Leeds,5014
+1077,Grace Lewis,Male,48,Marketing,Marketing Analyst,Bachelor,88566,2,14,3/22/2012,,Active,No,38,2,Birmingham,5004
+1078,William Anderson,Female,56,Marketing,Marketing Specialist,Master,52015,2,8,1/17/2018,,Active,Yes,13,3,Manchester,5005
+1079,Sophia Harris,Male,26,Operations,Operations Manager,MBA,40371,3,12,8/25/2014,,Active,Yes,18,5,Birmingham,5006
+1080,Sophia Scott,Male,23,HR,HR Executive,Bachelor,62838,3,16,5/2/2010,,Active,Yes,18,4,Leeds,5004
+1081,Emma Walker,Male,52,IT,Software Engineer,MBA,45683,5,8,2/13/2018,,Active,No,39,1,London,5016
+1082,Daniel Brown,Female,49,Marketing,Marketing Specialist,Master,119730,2,14,6/3/2012,,Active,Yes,18,3,Leeds,5019
+1083,Matthew Green,Female,46,Operations,Operations Analyst,Bachelor,54996,5,5,11/25/2021,,Active,Yes,37,4,Manchester,5014
+1084,Ethan Lewis,Female,51,IT,Senior Developer,MBA,73408,3,7,5/1/2019,,Active,Yes,53,4,London,5003
+1085,Mia Jones,Male,27,IT,Data Analyst,MBA,113608,5,14,3/2/2012,,Active,No,52,1,Liverpool,5012
+1086,Emma Scott,Female,25,Finance,Accountant,Bachelor,60280,4,3,6/20/2023,,Active,Yes,16,3,Leeds,5012
+1087,Isabella Green,Male,39,Operations,Operations Supervisor,MBA,112972,1,11,1/27/2015,,Active,No,11,2,Birmingham,5010
+1088,Benjamin Clark,Female,44,Sales,Sales Executive,Bachelor,44018,1,12,1/26/2014,,Active,Yes,34,4,Liverpool,5011
+1089,Benjamin Green,Male,45,Finance,Financial Analyst,Bachelor,60392,2,1,3/9/2026,,Active,Yes,53,1,Birmingham,5015
+1090,James Young,Female,53,Operations,Operations Manager,Master,96349,1,7,12/1/2019,,Active,No,53,5,Liverpool,5017
+1091,John Anderson,Female,24,HR,HR Executive,Bachelor,57987,3,8,11/12/2018,6/23/2020,Terminated,No,30,1,London,5016
+1092,Sophia Young,Female,33,HR,Recruitment Specialist,MBA,86421,1,8,7/12/2018,,Active,No,57,1,Liverpool,5001
+1093,Alexander Lewis,Female,26,Finance,Finance Manager,Bachelor,93088,1,4,11/30/2022,,Active,No,20,5,Liverpool,5012
+1094,Alexander Young,Male,49,Sales,Sales Executive,Master,80668,3,11,6/17/2015,,Active,Yes,31,2,London,5017
+1095,Mia Jones,Male,55,Operations,Operations Manager,Bachelor,59194,3,12,5/8/2014,4/8/2019,Terminated,Yes,21,5,Manchester,5003
+1096,Daniel Scott,Male,53,IT,Senior Developer,MBA,81436,2,4,8/24/2022,,Active,No,14,4,Liverpool,5010
+1097,Ava Walker,Female,59,Sales,Sales Manager,Bachelor,47456,3,9,11/23/2017,,Active,No,14,1,Leeds,5020
+1098,Sarah Walker,Female,51,Operations,Operations Supervisor,MBA,64672,3,4,6/7/2022,9/19/2031,Terminated,No,42,2,London,5015
+1099,Olivia Johnson,Male,43,Marketing,Marketing Specialist,MBA,97377,4,15,11/22/2011,,Active,Yes,33,3,Birmingham,5013
+1100,Ethan Brown,Female,43,Marketing,Marketing Analyst,Bachelor,113133,4,3,5/30/2023,,Active,No,26,5,Manchester,5011
+1101,Alexander Jones,Male,59,Marketing,Digital Marketing Manager,MBA,51104,3,13,3/4/2013,8/25/2017,Terminated,No,51,3,Manchester,5017
+1102,Ava Taylor,Male,49,Operations,Operations Manager,Master,103736,2,8,2/12/2018,,Active,Yes,18,2,London,5010
+1103,Ethan Green,Male,54,Operations,Operations Manager,MBA,89377,2,5,10/23/2021,,Active,Yes,21,5,Manchester,5015
+1104,Daniel Green,Male,48,Finance,Finance Manager,MBA,98841,2,1,3/3/2025,,Active,Yes,29,4,Manchester,5012
+1105,Charlotte Taylor,Female,51,Finance,Financial Analyst,MBA,58140,3,8,7/26/2018,,Active,Yes,51,4,Birmingham,5018
+1106,Olivia Jackson,Male,55,Sales,Sales Manager,MBA,59313,4,10,5/24/2016,,Active,Yes,24,4,Birmingham,5001
+1107,Alexander Brown,Female,25,IT,Senior Developer,Bachelor,43694,3,5,4/5/2021,,Active,Yes,55,3,Manchester,5005
+1108,Emily Walker,Male,40,IT,Data Analyst,Bachelor,42490,3,1,8/12/2025,,Active,Yes,19,5,Leeds,5017
+1109,Sarah Thomas,Female,29,Finance,Finance Manager,MBA,99914,1,11,5/1/2015,,Active,Yes,41,5,Leeds,5001
+1110,Mia Thomas,Male,31,Finance,Accountant,Master,64551,1,7,8/18/2019,,Active,No,14,5,Leeds,5017
+1111,Mia Jackson,Male,46,IT,Data Analyst,Master,48855,3,16,12/23/2010,,Active,Yes,56,1,Leeds,5011
+1112,Olivia Walker,Male,24,Finance,Accountant,Master,63891,2,4,3/31/2022,,Active,Yes,55,4,London,5010
+1113,Ava Young,Male,24,HR,HR Executive,MBA,102049,3,16,12/10/2010,,Active,Yes,58,2,Birmingham,5012
+1114,Charlotte Clark,Male,43,Finance,Accountant,Master,90678,3,14,10/16/2012,,Active,Yes,41,4,Birmingham,5017
+1115,Grace Taylor,Female,27,Marketing,Digital Marketing Manager,Master,82101,1,7,7/10/2019,,Active,Yes,30,3,Birmingham,5015
+1116,Sarah Martin,Female,32,Marketing,Digital Marketing Manager,Master,75986,1,7,12/16/2019,,Active,Yes,52,4,Birmingham,5017
+1117,Daniel Johnson,Male,23,HR,HR Manager,Bachelor,70932,3,3,8/18/2023,,Active,No,34,5,London,5020
+1118,David Scott,Male,50,Finance,Financial Analyst,MBA,88096,4,8,5/6/2018,,Active,No,51,3,Manchester,5004
+1119,Isabella Wilson,Male,33,IT,Senior Developer,Master,98493,2,5,8/12/2021,,Active,No,54,4,Manchester,5004
+1120,Daniel Brown,Male,26,IT,Senior Developer,MBA,85537,1,13,11/15/2013,,Active,No,29,2,Manchester,5012
+1121,Emily Smith,Male,29,HR,HR Executive,MBA,115009,3,13,2/11/2013,,Active,No,45,2,Leeds,5003
+1122,Matthew Lewis,Male,41,IT,System Administrator,MBA,49666,2,1,1/30/2026,,Active,No,51,1,Liverpool,5015
+1123,Michael Lewis,Female,30,Operations,Operations Supervisor,Bachelor,56274,5,2,5/8/2024,,Active,Yes,29,2,Manchester,5011
+1124,William Anderson,Male,44,Operations,Operations Supervisor,MBA,75972,2,10,5/15/2016,,Active,No,49,5,London,5017
+1125,Grace Green,Male,59,Operations,Operations Analyst,MBA,45399,1,13,6/17/2013,,Active,Yes,12,5,Birmingham,5007
+1126,Ava Hall,Female,23,IT,Software Engineer,MBA,93227,3,2,1/25/2024,,Active,No,14,1,Manchester,5015
+1127,Michael Harris,Female,52,IT,Senior Developer,MBA,85268,4,12,7/30/2014,,Active,Yes,58,3,Leeds,5018
+1128,Daniel Thomas,Male,42,HR,HR Manager,Bachelor,46632,3,6,6/18/2020,,Active,No,49,4,Manchester,5006
+1129,Olivia Hall,Female,58,Marketing,Digital Marketing Manager,Master,105373,3,9,1/5/2017,,Active,No,11,1,Liverpool,5017
+1130,Sarah White,Female,37,HR,HR Executive,MBA,101680,3,3,1/31/2023,,Active,Yes,16,4,Manchester,5009
+1131,Benjamin King,Female,47,Finance,Financial Analyst,Master,112512,3,15,1/6/2011,,Active,Yes,34,5,Liverpool,5018
+1132,Ethan King,Female,29,HR,HR Executive,Bachelor,66090,5,14,3/3/2012,,Active,No,42,1,London,5002
+1133,Grace Young,Male,43,IT,Software Engineer,Master,81750,2,5,8/25/2021,,Active,No,49,3,Leeds,5011
+1134,Mia Harris,Female,58,Finance,Accountant,Bachelor,94596,5,6,8/26/2020,,Active,No,60,1,Leeds,5016
+1135,Benjamin Hall,Female,59,Operations,Operations Manager,MBA,89832,2,11,2/8/2015,,Active,Yes,12,5,London,5007
+1136,James Lewis,Male,50,Finance,Accountant,MBA,101814,1,7,5/24/2019,,Active,Yes,43,2,Leeds,5011
+1137,Isabella Harris,Female,55,IT,Senior Developer,MBA,74650,5,9,1/14/2017,3/11/2023,Terminated,No,22,2,Birmingham,5018
+1138,Emily Harris,Female,36,Finance,Finance Manager,Master,113464,3,10,6/25/2016,,Active,No,17,5,Leeds,5013
+1139,David Martin,Female,44,HR,HR Executive,MBA,73612,4,10,7/7/2016,,Active,Yes,22,5,Birmingham,5018
+1140,Sophia Thomas,Female,30,Sales,Sales Executive,MBA,109604,2,3,10/23/2023,,Active,Yes,13,1,Liverpool,5011
+1141,Isabella Taylor,Female,28,Marketing,Marketing Analyst,MBA,102350,4,13,1/31/2013,,Active,Yes,58,3,Birmingham,5010
+1142,Sarah Taylor,Male,27,Marketing,Marketing Analyst,Bachelor,44763,4,4,11/17/2022,,Active,No,21,3,London,5001
+1143,Ava Walker,Female,58,Operations,Operations Supervisor,MBA,108723,4,14,5/29/2012,3/1/2017,Terminated,Yes,42,4,Birmingham,5007
+1144,William Taylor,Male,43,HR,HR Manager,MBA,84185,3,1,5/26/2026,,Active,Yes,21,5,Liverpool,5014
+1145,Michael Hall,Female,27,IT,Senior Developer,Bachelor,40895,3,1,1/4/2025,,Active,No,25,4,Birmingham,5011
+1146,Mia Thomas,Female,59,Marketing,Marketing Specialist,MBA,55495,4,4,11/7/2022,,Active,No,20,4,Leeds,5010
+1147,Michael Hall,Male,40,Finance,Financial Analyst,Master,119395,3,3,10/15/2023,,Active,No,54,5,Liverpool,5018
+1148,David Young,Male,37,Marketing,Marketing Analyst,MBA,87419,1,3,5/13/2023,,Active,Yes,13,5,Leeds,5007
+1149,James Scott,Male,32,Finance,Finance Manager,Bachelor,106895,4,5,9/2/2021,,Active,Yes,39,2,Leeds,5014
+1150,Ava Smith,Female,58,Sales,Sales Manager,Master,40395,2,4,7/14/2022,,Active,Yes,12,4,Birmingham,5003
+1151,Olivia Jones,Male,26,IT,System Administrator,Master,90132,4,16,9/17/2010,,Active,No,34,1,Leeds,5005
+1152,Michael Thomas,Female,29,HR,HR Manager,Bachelor,79107,4,4,1/19/2022,,Active,No,44,4,Manchester,5008
+1153,Emma Johnson,Female,44,HR,Recruitment Specialist,Master,42050,2,10,3/8/2016,,Active,Yes,14,1,Leeds,5002
+1154,Sophia Johnson,Female,60,Marketing,Marketing Analyst,Master,70715,5,1,10/10/2025,,Active,Yes,58,1,Manchester,5017
+1155,Grace Harris,Female,36,Marketing,Marketing Specialist,Master,58777,5,4,12/3/2022,,Active,Yes,36,3,Birmingham,5002
+1156,Mia Clark,Male,49,Operations,Operations Supervisor,Master,94568,4,5,2/12/2021,,Active,Yes,29,4,Manchester,5018
+1157,Michael Walker,Female,37,HR,HR Manager,MBA,94090,4,10,9/29/2016,,Active,Yes,34,2,Birmingham,5007
+1158,James Johnson,Female,27,IT,Senior Developer,Master,119294,5,8,4/28/2018,,Active,Yes,14,2,Leeds,5018
+1159,John Anderson,Male,52,HR,HR Manager,MBA,55376,4,9,6/20/2017,,Active,Yes,54,5,Manchester,5013
+1160,Isabella Martin,Male,57,Finance,Finance Manager,Master,87139,5,10,5/7/2016,,Active,No,39,1,Liverpool,5011
+1161,Sophia Jones,Male,45,Finance,Financial Analyst,Master,112523,5,7,4/14/2019,,Active,No,28,2,Manchester,5011
+1162,Ethan Jackson,Male,46,Operations,Operations Analyst,MBA,104303,4,11,7/7/2015,,Active,Yes,56,3,Manchester,5005
+1163,Sarah Brown,Female,33,Operations,Operations Supervisor,Bachelor,40836,4,2,5/24/2024,4/9/2031,Terminated,Yes,50,2,London,5005
+1164,Grace Green,Male,35,Operations,Operations Analyst,MBA,103944,1,6,3/24/2020,,Active,Yes,44,5,Liverpool,5001
+1165,Ava Smith,Male,55,Marketing,Digital Marketing Manager,MBA,96436,2,10,2/29/2016,,Active,Yes,16,5,Manchester,5008
+1166,Alexander Brown,Male,55,Finance,Finance Manager,Master,100161,5,9,12/13/2017,,Active,Yes,54,2,Birmingham,5003
+1167,Emily Johnson,Male,27,IT,Data Analyst,MBA,62463,1,8,7/4/2018,,Active,No,37,3,Leeds,5004
+1168,Emily Jackson,Male,36,HR,HR Manager,Bachelor,76749,5,1,7/12/2025,,Active,Yes,21,3,London,5007
+1169,Sophia Scott,Male,47,Sales,Sales Manager,MBA,110852,3,10,9/17/2016,,Active,No,58,2,London,5017
+1170,David Harris,Female,25,Sales,Sales Associate,MBA,118067,4,7,10/21/2019,,Active,No,11,3,Liverpool,5016
+1171,Benjamin Clark,Male,44,Operations,Operations Manager,MBA,78715,2,8,6/3/2018,,Active,Yes,15,3,Manchester,5013
+1172,John White,Male,46,Finance,Finance Manager,Master,75358,1,8,2/2/2018,,Active,Yes,15,2,Liverpool,5015
+1173,David Green,Female,28,Sales,Sales Associate,Master,90493,1,14,1/5/2012,,Active,No,36,4,London,5018
+1174,Olivia Jones,Male,58,Operations,Operations Analyst,Master,75180,4,13,10/21/2013,,Active,Yes,14,2,Liverpool,5009
+1175,Sophia Hall,Female,41,IT,Software Engineer,Master,54021,2,15,9/23/2011,,Active,No,10,4,Birmingham,5020
+1176,Grace Jones,Female,43,IT,Senior Developer,Master,119064,2,9,7/5/2017,,Active,No,30,2,Liverpool,5011
+1177,William Clark,Female,53,Operations,Operations Analyst,Bachelor,113905,2,11,6/9/2015,,Active,Yes,53,5,London,5015
+1178,Charlotte Hall,Male,50,Finance,Financial Analyst,MBA,79692,2,1,7/16/2025,,Active,No,52,2,Liverpool,5013
+1179,Isabella Young,Male,50,Operations,Operations Supervisor,Master,111256,1,6,9/30/2020,,Active,No,54,5,Leeds,5003
+1180,Grace Johnson,Male,37,Marketing,Digital Marketing Manager,MBA,92378,3,2,11/28/2024,,Active,No,16,1,London,5009
+1181,Benjamin Thomas,Male,54,Marketing,Marketing Analyst,Master,91266,4,5,8/20/2021,,Active,Yes,32,1,Liverpool,5004
+1182,Michael Martin,Female,48,Sales,Sales Manager,Master,99681,2,14,8/8/2012,,Active,No,32,4,London,5015
+1183,Emma Smith,Female,42,Sales,Sales Manager,MBA,54334,2,10,9/25/2016,,Active,Yes,43,2,Leeds,5006
+1184,Alexander Taylor,Female,57,IT,Software Engineer,MBA,96640,4,6,5/13/2020,,Active,Yes,57,5,Manchester,5015
+1185,William Brown,Female,46,Sales,Sales Associate,Bachelor,110371,2,1,10/22/2025,,Active,No,30,2,Liverpool,5004
+1186,Alexander Green,Female,53,Operations,Operations Analyst,MBA,54972,3,2,5/2/2024,,Active,No,39,5,Manchester,5010
+1187,Emma Taylor,Male,30,Finance,Finance Manager,MBA,58528,5,14,8/23/2012,,Active,No,36,5,Manchester,5019
+1188,Olivia King,Female,49,HR,HR Manager,Master,77858,2,6,11/30/2020,,Active,Yes,30,4,Leeds,5002
+1189,Alexander King,Female,22,IT,System Administrator,Master,104451,4,13,1/23/2013,,Active,No,41,2,London,5019
+1190,Isabella White,Male,36,Finance,Financial Analyst,Master,114140,4,16,9/25/2010,,Active,Yes,46,1,Birmingham,5018
+1191,James Lewis,Female,56,Sales,Sales Executive,MBA,72444,3,1,2/15/2026,,Active,Yes,38,3,Birmingham,5003
+1192,Benjamin Martin,Female,29,HR,Recruitment Specialist,MBA,96120,2,12,9/16/2014,,Active,Yes,60,2,Manchester,5002
+1193,Ethan White,Female,56,Finance,Finance Manager,MBA,75041,5,3,5/22/2023,,Active,Yes,18,4,London,5009
+1194,Sophia Clark,Male,30,HR,HR Executive,Bachelor,115684,3,13,4/13/2013,,Active,No,34,4,London,5003
+1195,Mia Walker,Female,54,Marketing,Marketing Analyst,Master,116278,1,10,3/29/2016,,Active,Yes,56,4,Birmingham,5003
+1196,Ethan White,Female,35,IT,Senior Developer,MBA,115750,2,12,10/2/2014,,Active,No,60,3,London,5002
+1197,Daniel Walker,Male,51,Sales,Sales Executive,Master,66518,2,14,10/14/2012,7/23/2015,Terminated,No,20,3,London,5012
+1198,Sarah Clark,Female,27,Finance,Accountant,Master,70689,4,2,11/26/2024,10/4/2027,Terminated,Yes,55,1,London,5007
+1199,Daniel Smith,Female,26,HR,HR Manager,MBA,85032,1,3,4/26/2023,,Active,No,54,2,Liverpool,5003
+1200,Emma Harris,Male,46,Sales,Sales Manager,Master,57973,4,1,5/23/2026,,Active,Yes,51,2,London,5017
+1201,Michael Lewis,Male,32,IT,System Administrator,Bachelor,51362,1,9,11/16/2017,,Active,Yes,58,1,Leeds,5013
+1202,David Thomas,Female,49,Finance,Accountant,MBA,118644,5,13,2/19/2013,,Active,No,59,1,Birmingham,5007
+1203,Sophia Hall,Male,47,Finance,Finance Manager,Bachelor,71599,4,2,6/29/2024,,Active,Yes,43,1,Birmingham,5011
+1204,Olivia Hall,Male,46,Operations,Operations Manager,Bachelor,116986,1,7,6/10/2019,,Active,Yes,26,2,London,5002
+1205,Charlotte Lewis,Female,54,Finance,Accountant,Master,50803,5,2,2/6/2024,,Active,Yes,27,1,Birmingham,5003
+1206,David White,Male,31,Operations,Operations Supervisor,Master,71278,1,9,4/30/2017,,Active,Yes,15,4,London,5015
+1207,Emma Smith,Male,41,Marketing,Digital Marketing Manager,Bachelor,41487,2,2,10/4/2024,,Active,No,32,5,Leeds,5009
+1208,Emma Smith,Male,45,HR,HR Executive,Master,75649,5,10,1/11/2016,,Active,Yes,26,5,London,5016
+1209,Benjamin Taylor,Female,54,Finance,Finance Manager,Bachelor,73438,1,15,3/31/2011,,Active,Yes,24,5,London,5002
+1210,Michael Taylor,Male,37,Sales,Sales Executive,MBA,94967,2,6,7/31/2020,,Active,No,25,4,Birmingham,5009
+1211,Sarah Taylor,Male,58,Finance,Financial Analyst,MBA,46019,4,14,9/5/2012,,Active,Yes,39,3,Birmingham,5011
+1212,Ava Scott,Male,57,IT,Senior Developer,MBA,71795,4,16,3/7/2010,,Active,No,47,4,Manchester,5018
+1213,Isabella Martin,Male,31,Sales,Sales Associate,MBA,41257,3,7,3/14/2019,,Active,Yes,58,4,Birmingham,5004
+1214,Sarah Jones,Male,55,HR,Recruitment Specialist,Master,52193,1,7,6/2/2019,,Active,Yes,43,4,Birmingham,5015
+1215,Alexander Brown,Male,59,Sales,Sales Associate,MBA,48163,4,5,5/3/2021,,Active,Yes,25,3,Birmingham,5011
+1216,David Anderson,Female,42,Finance,Financial Analyst,MBA,54283,2,6,2/26/2020,,Active,Yes,20,4,Liverpool,5011
+1217,Daniel White,Female,29,Operations,Operations Analyst,Master,55717,1,8,1/14/2018,5/13/2021,Terminated,Yes,53,3,Leeds,5002
+1218,Mia Clark,Male,42,HR,Recruitment Specialist,Bachelor,79169,3,14,1/18/2012,,Active,Yes,11,4,Liverpool,5018
+1219,Michael Wilson,Male,28,IT,Data Analyst,Bachelor,69135,2,14,4/14/2012,,Active,Yes,35,3,London,5019
+1220,Daniel Jones,Female,26,Sales,Sales Executive,Master,56059,1,15,6/13/2011,,Active,No,13,2,Leeds,5014
+1221,Olivia Martin,Female,53,Sales,Sales Executive,Bachelor,76042,3,8,8/2/2018,,Active,No,19,1,Leeds,5020
+1222,Emily Johnson,Male,40,IT,Data Analyst,Master,90202,2,7,3/30/2019,,Active,No,22,5,Manchester,5018
+1223,Emily Martin,Male,46,Marketing,Digital Marketing Manager,MBA,82153,4,8,1/20/2018,,Active,No,21,1,Birmingham,5020
+1224,Emily Young,Male,23,Finance,Finance Manager,MBA,70508,2,15,4/25/2011,,Active,Yes,25,2,Birmingham,5018
+1225,Olivia Taylor,Male,36,Operations,Operations Manager,MBA,81681,3,8,9/17/2018,,Active,Yes,55,3,Leeds,5019
+1226,Olivia Hall,Male,58,HR,HR Manager,Bachelor,47362,2,5,1/15/2021,,Active,Yes,11,5,Liverpool,5001
+1227,Ethan Johnson,Female,34,HR,HR Manager,Bachelor,116888,2,9,8/23/2017,,Active,Yes,43,3,London,5012
+1228,Michael Taylor,Female,59,Sales,Sales Associate,Master,103858,3,9,7/20/2017,,Active,Yes,55,5,Leeds,5012
+1229,Ava Jones,Male,59,HR,HR Manager,MBA,40235,5,8,6/27/2018,,Active,No,59,5,London,5006
+1230,Emily Jones,Female,36,Marketing,Marketing Analyst,MBA,50198,2,4,9/7/2022,,Active,No,30,2,London,5011
+1231,David Martin,Female,22,Finance,Finance Manager,Bachelor,40167,1,12,9/14/2014,,Active,No,38,4,Manchester,5014
+1232,Emily Scott,Female,46,Finance,Accountant,MBA,69567,2,4,4/1/2022,,Active,No,14,1,Birmingham,5001
+1233,Alexander Taylor,Female,38,Sales,Sales Associate,Bachelor,111702,1,15,8/31/2011,,Active,No,48,5,Liverpool,5001
+1234,Emma Harris,Female,32,Operations,Operations Manager,Bachelor,93645,5,7,9/27/2019,,Active,No,52,3,Birmingham,5008
+1235,Emily Jones,Male,25,IT,Data Analyst,Master,40500,4,4,10/28/2022,,Active,Yes,28,5,Liverpool,5007
+1236,David Hall,Male,23,HR,HR Manager,Master,92096,4,13,10/31/2013,,Active,No,52,3,London,5018
+1237,Daniel Johnson,Female,33,Finance,Finance Manager,Master,100956,3,8,7/22/2018,,Active,Yes,27,5,London,5005
+1238,Charlotte Scott,Male,27,Marketing,Marketing Specialist,MBA,47993,4,9,9/17/2017,,Active,No,44,4,Leeds,5008
+1239,Sarah Young,Female,41,Sales,Sales Associate,MBA,114905,5,8,11/9/2018,11/12/2027,Terminated,Yes,17,4,Manchester,5006
+1240,Charlotte Anderson,Male,34,HR,Recruitment Specialist,Bachelor,117994,3,16,12/16/2010,,Active,No,56,1,London,5013
+1241,John Green,Female,57,Finance,Accountant,MBA,94997,1,10,3/12/2016,,Active,No,19,2,Leeds,5019
+1242,Isabella Martin,Male,28,Operations,Operations Analyst,Master,90206,4,14,4/7/2012,,Active,No,12,2,Birmingham,5013
+1243,Alexander Harris,Male,60,Marketing,Digital Marketing Manager,Bachelor,46460,4,1,7/23/2025,,Active,No,33,1,Birmingham,5010
+1244,Sophia Jones,Female,39,IT,Senior Developer,MBA,98079,3,1,8/13/2025,,Active,No,56,4,Leeds,5003
+1245,Matthew Martin,Male,50,HR,HR Manager,MBA,60836,1,7,2/18/2019,,Active,No,55,5,Liverpool,5005
+1246,Sophia Johnson,Male,33,HR,HR Executive,Bachelor,87235,2,12,7/3/2014,,Active,No,33,4,Leeds,5013
+1247,Daniel Taylor,Male,23,HR,HR Executive,MBA,112264,3,8,5/10/2018,,Active,No,20,3,London,5010
+1248,James Thomas,Male,46,Sales,Sales Associate,Bachelor,67096,3,13,8/27/2013,,Active,No,42,1,London,5016
+1249,Grace White,Male,33,Operations,Operations Supervisor,MBA,76094,4,16,3/11/2010,,Active,No,32,4,Birmingham,5007
+1250,Alexander Scott,Female,41,Marketing,Marketing Specialist,Bachelor,107045,3,5,9/5/2021,,Active,No,29,1,Liverpool,5003
+1251,William White,Female,39,Marketing,Marketing Specialist,Bachelor,107802,2,9,4/17/2017,,Active,Yes,48,4,Birmingham,5005
+1252,Alexander Johnson,Male,53,Finance,Accountant,MBA,114978,2,11,10/27/2015,5/10/2021,Terminated,No,56,2,Leeds,5016
+1253,Isabella Taylor,Female,54,Finance,Finance Manager,Bachelor,101706,2,13,10/24/2013,,Active,No,56,5,Manchester,5011
+1254,Ava Lewis,Male,36,Finance,Finance Manager,Master,74152,5,11,1/4/2015,,Active,No,39,1,Liverpool,5002
+1255,Alexander Young,Male,52,HR,HR Executive,Master,47086,2,5,3/23/2021,,Active,Yes,22,3,Liverpool,5019
+1256,David Hall,Female,31,Finance,Finance Manager,MBA,63176,3,1,1/19/2026,,Active,Yes,10,4,Birmingham,5007
+1257,David Jones,Male,58,HR,Recruitment Specialist,Master,96283,4,6,12/24/2020,,Active,No,40,4,London,5002
+1258,Matthew Anderson,Male,45,Sales,Sales Executive,MBA,40540,2,9,3/24/2017,,Active,Yes,54,3,Birmingham,5005
+1259,David Johnson,Male,46,Operations,Operations Analyst,Master,99759,5,3,3/16/2023,,Active,No,37,2,Birmingham,5016
+1260,Sophia Jones,Female,34,HR,HR Manager,MBA,42872,5,7,1/18/2019,,Active,Yes,17,3,London,5013
+1261,Sarah Wilson,Female,56,Operations,Operations Supervisor,Bachelor,46322,1,15,2/3/2011,,Active,No,38,4,London,5018
+1262,John White,Female,52,Marketing,Marketing Analyst,MBA,53235,5,13,6/8/2013,,Active,No,49,5,Manchester,5014
+1263,Emma Wilson,Male,54,Marketing,Marketing Analyst,Bachelor,119823,2,3,11/9/2023,,Active,No,43,2,Birmingham,5014
+1264,James Hall,Female,32,Sales,Sales Manager,Bachelor,40358,1,4,4/18/2022,,Active,Yes,17,5,Liverpool,5005
+1265,William Thomas,Male,54,Sales,Sales Manager,Master,74619,4,1,3/25/2026,,Active,Yes,16,2,London,5010
+1266,Sarah Smith,Female,42,IT,Software Engineer,MBA,62349,3,14,8/7/2012,,Active,No,38,5,Birmingham,5003
+1267,Daniel Jackson,Female,43,HR,HR Executive,MBA,102684,4,14,7/21/2012,,Active,Yes,17,2,London,5006
+1268,Daniel Taylor,Male,48,Operations,Operations Supervisor,Master,87002,5,6,10/29/2020,,Active,Yes,53,2,Liverpool,5016
+1269,Ethan Smith,Male,48,IT,Software Engineer,MBA,84341,5,15,1/12/2011,,Active,Yes,37,2,Liverpool,5012
+1270,Olivia Young,Female,31,Operations,Operations Analyst,Master,61679,1,3,9/30/2023,,Active,No,30,2,Birmingham,5009
+1271,Alexander Thomas,Male,54,HR,HR Manager,Master,98220,5,4,5/7/2022,,Active,No,15,4,Liverpool,5011
+1272,Alexander Lewis,Male,53,Marketing,Marketing Specialist,MBA,111971,1,2,8/27/2024,,Active,Yes,60,5,Leeds,5010
+1273,Sophia Walker,Male,51,Finance,Finance Manager,MBA,118636,4,8,2/24/2018,,Active,No,55,4,London,5004
+1274,Ava King,Male,22,Finance,Accountant,Master,53935,1,9,12/19/2017,,Active,Yes,41,2,Liverpool,5004
+1275,James Walker,Female,34,HR,HR Manager,MBA,84293,1,14,9/16/2012,2/11/2018,Terminated,No,12,5,London,5015
+1276,Matthew Johnson,Female,59,Operations,Operations Supervisor,Master,116692,4,13,1/7/2013,1/24/2014,Terminated,Yes,54,5,Manchester,5005
+1277,Ethan Young,Male,46,Marketing,Marketing Analyst,Master,119822,2,3,6/21/2023,,Active,No,35,3,Birmingham,5015
+1278,Matthew White,Male,30,IT,Senior Developer,MBA,112559,2,3,7/7/2023,,Active,Yes,23,5,Birmingham,5012
+1279,Ethan Wilson,Male,33,Operations,Operations Analyst,MBA,102963,5,4,3/3/2022,,Active,No,53,5,Birmingham,5014
+1280,Sarah Johnson,Male,55,Sales,Sales Executive,Master,61094,3,16,7/27/2010,,Active,No,19,1,Birmingham,5007
+1281,Isabella Thomas,Male,44,IT,System Administrator,Bachelor,106967,3,14,4/19/2012,,Active,Yes,34,4,Liverpool,5011
+1282,Daniel Thomas,Male,22,Marketing,Digital Marketing Manager,MBA,88200,5,11,8/21/2015,,Active,Yes,59,2,Birmingham,5015
+1283,Emma Clark,Male,26,HR,HR Manager,Master,76583,5,13,11/24/2013,,Active,No,18,2,Leeds,5009
+1284,Michael Harris,Male,43,IT,Data Analyst,MBA,79472,4,1,12/1/2025,5/13/2027,Terminated,No,14,3,Leeds,5008
+1285,Isabella King,Male,55,Sales,Sales Manager,Bachelor,85796,2,5,5/1/2021,,Active,Yes,52,3,Birmingham,5012
+1286,Isabella Smith,Female,35,Operations,Operations Manager,MBA,85351,4,5,11/24/2021,,Active,Yes,51,5,Leeds,5008
+1287,Isabella White,Male,42,IT,Data Analyst,MBA,89146,5,14,7/17/2012,,Active,No,41,1,Birmingham,5007
+1288,Isabella King,Female,54,Sales,Sales Executive,MBA,48581,2,14,2/26/2012,,Active,Yes,53,4,London,5007
+1289,Daniel Harris,Female,26,Marketing,Marketing Specialist,Bachelor,49600,1,1,5/22/2025,,Active,Yes,60,3,Leeds,5003
+1290,Alexander Lewis,Male,38,IT,Senior Developer,Bachelor,91052,1,8,9/14/2018,,Active,Yes,51,5,London,5019
+1291,Ava Green,Male,26,Finance,Financial Analyst,Master,97367,4,5,4/12/2021,,Active,No,52,1,Liverpool,5006
+1292,Isabella White,Male,30,Marketing,Digital Marketing Manager,Bachelor,79066,3,8,10/9/2018,,Active,Yes,45,5,Manchester,5004
+1293,Isabella Brown,Male,22,Operations,Operations Analyst,Bachelor,85069,2,3,5/20/2023,,Active,No,51,5,Manchester,5006
+1294,Olivia Scott,Male,36,Operations,Operations Manager,MBA,100458,5,11,9/2/2015,,Active,Yes,28,1,Birmingham,5004
+1295,Sophia Wilson,Male,59,IT,Senior Developer,MBA,49149,2,9,6/3/2017,,Active,No,41,4,Birmingham,5020
+1296,Ethan Lewis,Female,59,HR,HR Manager,Bachelor,81053,2,4,9/8/2022,,Active,Yes,55,4,Birmingham,5012
+1297,Ava Hall,Male,43,IT,Data Analyst,Bachelor,119511,1,6,5/19/2020,,Active,No,18,5,Manchester,5009
+1298,Benjamin Scott,Male,26,Sales,Sales Manager,MBA,67886,1,5,5/17/2021,,Active,No,44,5,Liverpool,5005
+1299,Ava Jones,Female,47,HR,HR Executive,MBA,106900,1,3,3/24/2023,,Active,No,33,5,London,5008
+1300,Benjamin Scott,Male,54,HR,Recruitment Specialist,Bachelor,103373,3,6,1/4/2020,,Active,Yes,24,4,Manchester,5003
+1301,Matthew Martin,Female,45,HR,HR Executive,Master,99591,1,16,12/17/2010,,Active,Yes,51,3,London,5017
+1302,Alexander Clark,Female,38,Operations,Operations Analyst,MBA,50202,5,4,3/18/2022,,Active,No,34,2,Leeds,5013
+1303,John Young,Female,44,IT,Software Engineer,Master,61706,2,6,10/24/2020,,Active,Yes,42,3,Manchester,5005
+1304,Emma Thomas,Male,32,Finance,Finance Manager,Master,54855,4,3,7/3/2023,,Active,No,40,2,Leeds,5006
+1305,Benjamin Taylor,Female,23,HR,HR Manager,MBA,107193,1,16,12/20/2010,,Active,Yes,13,2,Birmingham,5006
+1306,Ava Brown,Female,60,Operations,Operations Manager,Master,119498,4,2,4/20/2024,,Active,No,20,2,Liverpool,5020
+1307,William Taylor,Male,59,HR,Recruitment Specialist,MBA,84914,4,3,12/24/2023,,Active,Yes,24,4,Liverpool,5005
+1308,Matthew Lewis,Male,23,HR,HR Manager,MBA,52622,2,5,9/22/2021,,Active,No,49,5,London,5018
+1309,Grace King,Male,27,IT,Data Analyst,MBA,96557,5,2,10/15/2024,,Active,No,33,1,Leeds,5014
+1310,Benjamin Wilson,Male,52,IT,System Administrator,Bachelor,73360,4,9,11/11/2017,,Active,Yes,15,3,Leeds,5018
+1311,John Scott,Female,38,HR,Recruitment Specialist,Bachelor,108126,1,16,2/14/2010,,Active,No,51,2,Birmingham,5014
+1312,William Jackson,Female,28,HR,Recruitment Specialist,Master,114012,3,7,7/23/2019,,Active,No,53,4,Manchester,5014
+1313,William White,Female,33,Finance,Accountant,Master,92183,2,4,7/17/2022,,Active,Yes,57,2,Liverpool,5006
+1314,Isabella Green,Male,35,Operations,Operations Supervisor,MBA,46822,2,8,12/26/2018,,Active,No,50,1,London,5005
+1315,Sophia Martin,Female,60,IT,Data Analyst,MBA,44948,4,15,12/24/2011,,Active,No,49,5,Birmingham,5020
+1316,James Young,Male,33,Marketing,Marketing Analyst,Bachelor,44405,5,5,2/1/2021,,Active,Yes,49,2,London,5012
+1317,Alexander Martin,Male,22,HR,Recruitment Specialist,Master,93143,5,15,12/13/2011,9/9/2021,Terminated,Yes,43,1,London,5003
+1318,William Thomas,Female,57,Operations,Operations Supervisor,Bachelor,99606,4,9,10/22/2017,,Active,Yes,26,2,Liverpool,5017
+1319,Emma Young,Male,57,Sales,Sales Manager,MBA,115352,3,5,4/14/2021,,Active,No,34,5,Liverpool,5008
+1320,John Hall,Female,51,Marketing,Marketing Specialist,Master,48854,4,6,5/2/2020,,Active,Yes,53,2,Birmingham,5014
+1321,William Thomas,Female,55,Operations,Operations Analyst,Bachelor,92288,3,16,3/21/2010,,Active,Yes,45,2,Liverpool,5011
+1322,James Hall,Female,35,Operations,Operations Supervisor,Bachelor,70783,2,10,1/14/2016,,Active,No,23,2,Manchester,5008
+1323,Emily Green,Female,31,Sales,Sales Executive,MBA,45539,4,14,9/9/2012,4/8/2021,Terminated,No,49,3,Liverpool,5019
+1324,Sophia Scott,Female,53,HR,HR Manager,Bachelor,108909,4,5,6/19/2021,,Active,No,44,1,Leeds,5012
+1325,Daniel Harris,Female,33,IT,Data Analyst,Bachelor,67623,4,14,9/13/2012,,Active,Yes,30,3,Leeds,5009
+1326,Grace Harris,Male,57,Finance,Finance Manager,Bachelor,105374,4,11,4/27/2015,,Active,Yes,36,3,Birmingham,5013
+1327,Benjamin Thomas,Female,50,HR,HR Manager,MBA,75382,2,4,10/25/2022,,Active,No,34,2,Manchester,5005
+1328,Matthew King,Female,22,HR,Recruitment Specialist,Master,103782,3,7,6/16/2019,,Active,No,45,5,London,5013
+1329,Emily Wilson,Male,32,Sales,Sales Manager,MBA,83864,3,12,11/1/2014,,Active,No,33,5,Leeds,5009
+1330,Grace Anderson,Female,23,IT,Software Engineer,Master,86544,3,14,9/20/2012,,Active,No,59,4,London,5013
+1331,Ethan Lewis,Female,51,Marketing,Digital Marketing Manager,MBA,114925,4,13,4/1/2013,,Active,Yes,15,2,Birmingham,5008
+1332,Grace Clark,Female,42,Marketing,Marketing Analyst,Master,87600,5,10,7/14/2016,,Active,No,36,2,Manchester,5001
+1333,David Anderson,Male,37,Marketing,Marketing Specialist,Master,53501,1,11,8/24/2015,7/2/2024,Terminated,Yes,40,5,London,5001
+1334,Michael Brown,Female,55,Sales,Sales Associate,Master,80549,2,14,5/1/2012,,Active,Yes,57,3,Liverpool,5005
+1335,Mia Harris,Male,55,HR,HR Executive,Master,110855,3,16,8/23/2010,,Active,No,18,5,Manchester,5019
+1336,Isabella White,Female,58,IT,Senior Developer,Master,110735,2,5,9/28/2021,,Active,Yes,38,3,Birmingham,5014
+1337,Michael Martin,Female,31,Finance,Finance Manager,Master,110136,1,16,3/28/2010,,Active,No,58,4,Birmingham,5001
+1338,Isabella Martin,Female,40,Operations,Operations Manager,Master,113472,4,11,3/10/2015,,Active,No,25,2,Liverpool,5013
+1339,Matthew Green,Male,38,Sales,Sales Associate,MBA,75633,3,7,6/21/2019,,Active,No,36,2,London,5006
+1340,Daniel Jackson,Male,40,Sales,Sales Associate,MBA,104486,2,2,4/14/2024,,Active,No,11,2,London,5018
+1341,Daniel Smith,Male,33,Sales,Sales Executive,Bachelor,59750,1,10,4/30/2016,,Active,No,23,3,Liverpool,5010
+1342,Ethan Brown,Female,45,IT,Software Engineer,Bachelor,74931,4,1,8/19/2025,,Active,Yes,44,4,Manchester,5007
+1343,Sophia Clark,Female,46,Sales,Sales Manager,Bachelor,44392,2,14,9/26/2012,10/1/2021,Terminated,No,57,1,Leeds,5007
+1344,Sarah King,Female,46,Marketing,Digital Marketing Manager,Bachelor,73202,4,10,12/31/2016,10/11/2019,Terminated,No,22,3,London,5007
+1345,Olivia Jackson,Male,37,Marketing,Digital Marketing Manager,Bachelor,91879,2,7,9/27/2019,,Active,Yes,12,5,Liverpool,5020
+1346,David Green,Male,45,Sales,Sales Manager,MBA,47871,1,11,7/31/2015,,Active,No,51,2,Leeds,5004
+1347,Mia Walker,Male,53,HR,Recruitment Specialist,Bachelor,42798,4,9,2/7/2017,12/11/2026,Terminated,No,56,2,Birmingham,5002
+1348,Emily Anderson,Female,50,Operations,Operations Supervisor,Bachelor,111253,3,10,8/11/2016,,Active,No,56,4,Birmingham,5020
+1349,William King,Male,26,Operations,Operations Analyst,Master,40094,5,13,6/23/2013,,Active,No,56,2,London,5020
+1350,Isabella Clark,Female,37,Finance,Financial Analyst,MBA,105214,5,1,3/4/2026,,Active,Yes,49,3,Birmingham,5014
+1351,Sarah Jones,Female,29,Sales,Sales Executive,Bachelor,66486,1,5,9/26/2021,,Active,No,22,1,London,5019
+1352,William Johnson,Female,53,Operations,Operations Analyst,Bachelor,119423,1,3,12/30/2023,,Active,Yes,23,4,London,5015
+1353,Sarah Green,Male,45,Operations,Operations Analyst,MBA,45328,1,7,5/1/2019,,Active,No,14,2,Leeds,5004
+1354,Matthew Thomas,Male,36,Operations,Operations Supervisor,MBA,63448,5,8,8/23/2018,,Active,No,57,1,Leeds,5012
+1355,Isabella Clark,Female,49,Sales,Sales Associate,Master,60732,5,13,9/28/2013,,Active,No,32,3,Leeds,5011
+1356,Ethan Green,Female,48,Marketing,Marketing Specialist,MBA,111516,2,7,8/29/2019,,Active,No,59,5,Birmingham,5012
+1357,Ava Green,Female,50,IT,Data Analyst,MBA,57705,3,16,1/2/2010,,Active,Yes,29,2,Manchester,5011
+1358,Benjamin Jones,Male,39,Operations,Operations Manager,Bachelor,100341,3,5,6/20/2021,,Active,Yes,18,3,Birmingham,5019
+1359,Alexander Scott,Male,36,Finance,Financial Analyst,MBA,50118,3,10,9/26/2016,,Active,No,21,4,Leeds,5004
+1360,Sarah Harris,Female,24,Marketing,Marketing Analyst,Master,94594,1,4,12/4/2022,,Active,Yes,57,5,London,5013
+1361,Benjamin Jones,Male,41,Operations,Operations Analyst,MBA,68940,2,16,12/4/2010,,Active,Yes,53,4,Liverpool,5020
+1362,Michael Jones,Male,36,IT,Senior Developer,Bachelor,102371,5,10,7/1/2016,,Active,Yes,45,4,Birmingham,5003
+1363,Michael Hall,Female,54,IT,Software Engineer,Master,91815,5,1,8/26/2025,,Active,Yes,45,5,Leeds,5008
+1364,Benjamin Brown,Male,26,Finance,Financial Analyst,MBA,94209,4,7,8/25/2019,,Active,No,32,2,Birmingham,5012
+1365,Daniel Green,Male,41,HR,HR Manager,Master,45882,2,9,11/4/2017,,Active,Yes,53,3,Manchester,5003
+1366,Ava Smith,Male,25,HR,HR Executive,MBA,54585,3,3,12/6/2023,9/2/2034,Terminated,No,40,1,Birmingham,5007
+1367,Isabella Hall,Male,35,Operations,Operations Supervisor,MBA,58526,1,5,9/26/2021,,Active,No,47,5,London,5009
+1368,Grace Jackson,Male,25,Finance,Financial Analyst,Master,41092,1,12,7/3/2014,,Active,No,52,3,Birmingham,5004
+1369,Alexander Young,Male,40,Marketing,Digital Marketing Manager,Bachelor,81347,4,8,9/2/2018,,Active,Yes,21,2,Leeds,5015
+1370,Emily Clark,Male,24,HR,Recruitment Specialist,Bachelor,42408,3,5,11/15/2021,,Active,No,32,3,Manchester,5017
+1371,John King,Female,25,Marketing,Marketing Analyst,Bachelor,59884,3,11,10/12/2015,,Active,No,52,2,London,5013
+1372,Ava Green,Male,48,HR,HR Executive,Master,111071,2,4,11/7/2022,,Active,Yes,51,2,Leeds,5018
+1373,Matthew Jones,Male,30,Finance,Finance Manager,Bachelor,114035,2,1,6/11/2025,,Active,No,14,5,Leeds,5004
+1374,Ethan Lewis,Male,42,HR,HR Executive,Master,98065,3,1,4/23/2026,,Active,Yes,59,2,London,5005
+1375,Benjamin Green,Male,23,Operations,Operations Manager,MBA,70432,2,3,11/3/2023,,Active,Yes,32,1,Liverpool,5005
+1376,Michael Taylor,Female,45,HR,HR Manager,Bachelor,44224,4,8,9/10/2018,,Active,Yes,27,4,Manchester,5007
+1377,Emily Harris,Male,26,HR,HR Executive,Bachelor,96040,4,7,11/8/2019,,Active,Yes,48,4,Birmingham,5013
+1378,Sarah Thomas,Male,55,Sales,Sales Associate,MBA,91853,1,6,2/17/2020,,Active,No,43,1,Manchester,5010
+1379,Charlotte White,Female,47,Finance,Accountant,Bachelor,107760,2,10,5/31/2016,,Active,No,51,4,London,5017
+1380,Alexander Lewis,Male,33,Operations,Operations Analyst,Master,43265,2,1,8/12/2025,,Active,No,47,2,Liverpool,5003
+1381,Olivia Wilson,Female,42,Marketing,Marketing Specialist,Bachelor,98903,3,2,7/19/2024,6/24/2034,Terminated,Yes,43,4,Leeds,5020
+1382,Olivia Harris,Male,46,Operations,Operations Supervisor,MBA,59672,2,8,7/15/2018,,Active,Yes,21,1,Liverpool,5010
+1383,Michael Anderson,Female,50,Finance,Financial Analyst,MBA,73175,1,2,1/19/2024,,Active,No,41,4,Leeds,5001
+1384,Daniel Lewis,Female,37,HR,HR Executive,Bachelor,118802,5,3,3/17/2023,,Active,Yes,25,5,Birmingham,5020
+1385,Mia Johnson,Male,25,HR,HR Manager,Bachelor,115771,5,13,4/29/2013,,Active,No,31,1,London,5004
+1386,Grace Scott,Female,33,HR,Recruitment Specialist,Bachelor,99682,5,1,1/27/2025,,Active,No,12,1,Birmingham,5011
+1387,David White,Female,46,Sales,Sales Manager,Bachelor,55993,3,7,8/2/2019,,Active,No,43,4,Leeds,5007
+1388,Matthew Brown,Male,25,Sales,Sales Manager,MBA,119269,3,4,10/25/2022,,Active,No,48,3,Birmingham,5017
+1389,Emily Hall,Female,30,Operations,Operations Manager,MBA,70503,3,4,8/15/2022,,Active,Yes,10,1,London,5015
+1390,Ethan Martin,Male,35,Operations,Operations Supervisor,MBA,67831,1,7,4/20/2019,,Active,Yes,54,3,Birmingham,5003
+1391,John Wilson,Female,41,Operations,Operations Supervisor,Master,84742,4,4,5/3/2022,,Active,Yes,21,2,Birmingham,5011
+1392,Michael Walker,Female,52,Sales,Sales Associate,Master,100616,4,2,6/25/2024,,Active,Yes,43,3,Leeds,5011
+1393,Mia Brown,Male,35,Operations,Operations Manager,Master,44085,3,1,5/17/2025,,Active,No,50,5,Manchester,5019
+1394,Ava Harris,Female,33,Operations,Operations Supervisor,Bachelor,75585,4,14,8/15/2012,,Active,Yes,41,2,Birmingham,5015
+1395,Mia Johnson,Female,35,Operations,Operations Manager,Bachelor,98166,5,10,10/12/2016,,Active,Yes,40,5,Manchester,5007
+1396,Ethan Jones,Female,52,Marketing,Marketing Specialist,MBA,57395,2,5,9/29/2021,,Active,Yes,39,4,Leeds,5004
+1397,David Harris,Male,41,Sales,Sales Manager,Bachelor,53513,5,1,5/30/2025,,Active,No,11,5,Birmingham,5007
+1398,Ethan Walker,Female,34,HR,Recruitment Specialist,Bachelor,75737,2,10,6/5/2016,,Active,Yes,27,1,London,5020
+1399,William Jones,Male,35,Operations,Operations Supervisor,Master,115246,2,9,11/9/2017,,Active,Yes,14,3,Leeds,5011
+1400,Sarah Wilson,Female,25,HR,HR Executive,Bachelor,51287,4,16,8/26/2010,,Active,No,21,5,Leeds,5015
+1401,Isabella Brown,Female,41,Finance,Finance Manager,MBA,57274,1,12,6/12/2014,,Active,No,16,4,Birmingham,5015
+1402,Grace Jackson,Female,36,HR,HR Executive,Master,64032,3,13,3/23/2013,,Active,No,39,4,London,5003
+1403,Olivia White,Female,29,Finance,Finance Manager,MBA,115324,2,6,9/26/2020,,Active,Yes,35,1,Birmingham,5018
+1404,Charlotte Thomas,Male,41,Operations,Operations Supervisor,Bachelor,111820,2,6,5/4/2020,,Active,No,34,1,Birmingham,5007
+1405,Sophia Taylor,Female,49,Operations,Operations Supervisor,MBA,50209,5,9,9/4/2017,,Active,No,17,5,Leeds,5015
+1406,Alexander Brown,Female,57,Sales,Sales Associate,Bachelor,118172,4,7,12/27/2019,,Active,No,41,1,London,5007
+1407,Michael Walker,Male,59,Marketing,Digital Marketing Manager,Master,91115,5,16,1/2/2010,,Active,No,22,2,Birmingham,5010
+1408,John Green,Female,49,Marketing,Digital Marketing Manager,Master,56718,3,9,9/21/2017,4/3/2025,Terminated,Yes,33,5,London,5001
+1409,Benjamin Clark,Female,29,Finance,Accountant,Master,90173,4,16,9/13/2010,,Active,No,37,5,Manchester,5006
+1410,Mia Lewis,Female,30,HR,HR Manager,Master,56455,2,4,6/17/2022,,Active,Yes,14,1,Manchester,5016
+1411,Charlotte Walker,Female,30,Sales,Sales Associate,MBA,95797,5,13,1/29/2013,,Active,Yes,39,5,Liverpool,5018
+1412,Grace Smith,Female,46,Finance,Accountant,Master,71031,5,11,1/24/2015,,Active,No,36,5,Leeds,5012
+1413,Emma Scott,Male,24,Operations,Operations Analyst,MBA,50494,2,6,11/2/2020,,Active,No,39,5,London,5017
+1414,David King,Male,37,IT,Senior Developer,MBA,46917,3,2,2/23/2024,,Active,Yes,40,4,Leeds,5016
+1415,Sarah Green,Female,48,Finance,Accountant,Master,113886,3,10,8/10/2016,,Active,Yes,50,4,Leeds,5006
+1416,Emily Brown,Male,40,Marketing,Marketing Specialist,MBA,50074,3,2,1/2/2024,,Active,No,18,5,Birmingham,5009
+1417,Benjamin Jones,Female,22,Marketing,Digital Marketing Manager,Master,88466,2,14,7/2/2012,,Active,No,60,2,Liverpool,5006
+1418,Michael Hall,Male,43,Sales,Sales Manager,Master,71188,4,13,4/3/2013,,Active,Yes,23,5,Birmingham,5002
+1419,Emily White,Female,29,Sales,Sales Manager,MBA,109798,2,13,10/4/2013,,Active,No,53,4,Liverpool,5009
+1420,Daniel Clark,Male,55,IT,Senior Developer,MBA,45376,1,16,4/8/2010,,Active,No,37,5,Birmingham,5011
+1421,Alexander Walker,Female,39,Sales,Sales Associate,MBA,71692,5,11,9/23/2015,,Active,Yes,43,3,Manchester,5011
+1422,Matthew Wilson,Male,22,Sales,Sales Associate,Master,86073,2,16,4/8/2010,,Active,No,26,2,London,5001
+1423,James Green,Male,25,Operations,Operations Supervisor,Bachelor,55725,1,2,9/22/2024,,Active,Yes,34,5,Manchester,5004
+1424,David Walker,Male,38,Finance,Finance Manager,Master,82389,3,6,6/22/2020,,Active,Yes,59,1,Birmingham,5002
+1425,William Taylor,Female,46,Finance,Finance Manager,Bachelor,104450,2,15,5/8/2011,,Active,No,21,4,London,5005
+1426,Daniel Jackson,Female,35,Operations,Operations Manager,Bachelor,49557,1,2,6/6/2024,,Active,No,59,4,London,5016
+1427,Michael Harris,Male,22,Sales,Sales Manager,MBA,40485,5,2,11/27/2024,,Active,No,40,4,Liverpool,5003
+1428,Emily Wilson,Male,22,IT,Senior Developer,Master,79692,4,1,6/17/2025,,Active,Yes,50,1,Birmingham,5018
+1429,Olivia King,Female,27,IT,Data Analyst,Master,65035,3,10,7/3/2016,,Active,No,16,3,Liverpool,5003
+1430,Benjamin Thomas,Female,34,HR,HR Executive,Master,48256,5,16,10/20/2010,,Active,No,41,5,Liverpool,5001
+1431,Sarah Clark,Male,43,Sales,Sales Executive,Bachelor,108566,4,9,7/29/2017,,Active,Yes,57,5,Manchester,5003
+1432,Grace Johnson,Male,31,IT,Software Engineer,MBA,57109,1,2,8/31/2024,,Active,Yes,50,1,Birmingham,5004
+1433,Emma Wilson,Female,32,Operations,Operations Analyst,MBA,68910,1,15,6/8/2011,,Active,Yes,37,3,Liverpool,5011
+1434,James Johnson,Male,58,Operations,Operations Supervisor,Bachelor,83975,1,13,1/30/2013,,Active,Yes,27,2,Liverpool,5006
+1435,Benjamin Johnson,Female,57,HR,HR Manager,Bachelor,89300,2,7,11/3/2019,,Active,Yes,41,1,London,5001
+1436,Ava Lewis,Male,27,Marketing,Digital Marketing Manager,Master,56632,2,2,8/14/2024,,Active,Yes,50,3,Leeds,5015
+1437,Grace Taylor,Female,37,HR,Recruitment Specialist,Master,51537,3,3,9/11/2023,,Active,No,36,1,Leeds,5008
+1438,Isabella Young,Male,29,Operations,Operations Manager,Master,67277,3,14,2/23/2012,,Active,Yes,22,1,Manchester,5016
+1439,Mia White,Female,33,HR,HR Manager,Master,72949,3,1,1/11/2025,8/20/2026,Terminated,No,12,1,London,5018
+1440,David Thomas,Male,32,Sales,Sales Associate,Master,117687,5,6,11/17/2020,,Active,No,36,2,Birmingham,5008
+1441,Charlotte Anderson,Male,42,HR,HR Executive,Bachelor,49637,4,14,3/14/2012,,Active,No,13,4,Manchester,5007
+1442,James Martin,Female,33,IT,Senior Developer,Bachelor,84025,2,8,5/18/2018,,Active,Yes,54,5,London,5009
+1443,Ethan Thomas,Male,29,IT,Senior Developer,MBA,60550,5,6,4/14/2020,,Active,Yes,46,5,Manchester,5003
+1444,Daniel Jackson,Female,55,IT,Data Analyst,MBA,96113,2,12,11/9/2014,,Active,Yes,30,4,Leeds,5008
+1445,Emily Young,Male,58,Sales,Sales Executive,Master,109615,4,7,5/16/2019,10/26/2020,Terminated,No,54,1,Liverpool,5016
+1446,Charlotte Anderson,Male,27,Operations,Operations Manager,Master,78769,2,16,4/12/2010,,Active,Yes,11,4,Birmingham,5006
+1447,Daniel Walker,Female,58,Marketing,Marketing Specialist,MBA,93131,2,3,2/3/2023,,Active,No,50,4,London,5003
+1448,William Green,Female,43,Operations,Operations Supervisor,MBA,67151,1,16,9/25/2010,,Active,No,57,1,Leeds,5012
+1449,Sarah Martin,Male,29,IT,Senior Developer,Bachelor,113241,1,8,3/14/2018,,Active,Yes,18,3,Manchester,5018
+1450,James Thomas,Male,52,Marketing,Marketing Analyst,Master,75043,5,3,1/5/2023,,Active,No,27,1,London,5012
+1451,Emma Hall,Female,50,IT,Senior Developer,Master,88253,1,5,3/31/2021,,Active,Yes,39,1,London,5013
+1452,Emma Jones,Male,40,Sales,Sales Manager,Bachelor,66772,5,14,6/14/2012,,Active,Yes,28,4,Leeds,5005
+1453,John White,Female,44,IT,Software Engineer,Bachelor,42888,2,7,12/16/2019,,Active,No,36,5,Birmingham,5011
+1454,Isabella Walker,Female,59,Marketing,Marketing Analyst,Master,114350,2,1,8/18/2025,,Active,No,20,3,Manchester,5016
+1455,Daniel Taylor,Female,40,Sales,Sales Associate,Bachelor,110165,3,13,4/30/2013,,Active,Yes,21,2,Manchester,5008
+1456,William Martin,Male,24,Finance,Financial Analyst,Bachelor,113726,1,4,11/20/2022,,Active,No,32,2,Birmingham,5015
+1457,Emily Jones,Male,56,Finance,Finance Manager,Master,60454,1,14,9/22/2012,4/6/2018,Terminated,No,51,3,Liverpool,5010
+1458,Emma Hall,Male,58,Marketing,Marketing Specialist,Bachelor,112215,1,7,12/1/2019,,Active,No,11,4,Leeds,5008
+1459,James Scott,Female,44,Sales,Sales Associate,Bachelor,76428,2,9,4/27/2017,,Active,Yes,15,5,Liverpool,5003
+1460,Matthew Johnson,Female,34,IT,Senior Developer,Master,59391,4,9,2/16/2017,,Active,No,34,3,London,5010
+1461,David Anderson,Female,44,Finance,Accountant,Master,94474,4,7,12/30/2019,,Active,No,20,4,Liverpool,5005
+1462,Matthew Harris,Male,31,HR,HR Manager,MBA,89253,1,10,10/20/2016,,Active,Yes,36,3,Liverpool,5006
+1463,Alexander White,Female,58,HR,Recruitment Specialist,Master,45535,3,12,6/21/2014,,Active,No,41,5,Liverpool,5008
+1464,Emily Wilson,Male,22,HR,Recruitment Specialist,MBA,77707,4,11,11/22/2015,,Active,Yes,41,2,London,5004
+1465,Benjamin Hall,Female,53,Sales,Sales Associate,Master,73804,4,3,6/8/2023,,Active,Yes,33,5,Leeds,5001
+1466,Daniel Jones,Female,32,Operations,Operations Analyst,Bachelor,46932,3,15,4/25/2011,,Active,No,36,3,London,5010
+1467,Olivia Wilson,Female,55,Marketing,Digital Marketing Manager,Bachelor,111265,3,15,9/22/2011,,Active,No,53,3,Birmingham,5012
+1468,John Jones,Male,56,Operations,Operations Supervisor,Master,88891,4,9,11/20/2017,,Active,No,31,2,London,5007
+1469,Isabella Green,Male,54,HR,Recruitment Specialist,MBA,109742,5,12,3/24/2014,,Active,Yes,36,4,London,5004
+1470,Mia Jones,Male,23,IT,System Administrator,MBA,108566,3,9,10/23/2017,,Active,Yes,55,3,London,5004
+1471,Ava Jones,Male,30,Marketing,Marketing Specialist,Bachelor,50302,4,13,3/12/2013,,Active,Yes,14,1,Liverpool,5014
+1472,Matthew Scott,Male,34,Sales,Sales Executive,Master,55587,3,16,9/26/2010,,Active,Yes,14,3,London,5004
+1473,Mia Smith,Male,60,HR,HR Manager,Bachelor,76356,5,3,3/7/2023,4/1/2026,Terminated,No,32,2,Leeds,5020
+1474,Benjamin Smith,Male,54,Operations,Operations Supervisor,Bachelor,65106,3,15,7/14/2011,,Active,Yes,58,5,London,5004
+1475,Benjamin Taylor,Male,54,Marketing,Marketing Analyst,MBA,54067,2,6,8/24/2020,,Active,No,34,4,Manchester,5017
+1476,Emma Young,Male,48,Sales,Sales Executive,Master,87349,3,9,1/18/2017,,Active,Yes,15,3,Liverpool,5004
+1477,Daniel Thomas,Female,40,IT,System Administrator,Master,96093,2,3,6/20/2023,,Active,Yes,40,3,Manchester,5001
+1478,David Wilson,Female,28,IT,Software Engineer,Master,92510,5,7,10/29/2019,,Active,Yes,57,2,London,5012
+1479,Alexander Wilson,Male,43,HR,HR Manager,Master,105419,3,3,5/6/2023,,Active,No,58,4,Birmingham,5016
+1480,Daniel Wilson,Female,53,Operations,Operations Manager,Master,104138,4,10,4/3/2016,,Active,Yes,50,2,London,5004
+1481,Olivia Clark,Male,26,IT,Senior Developer,Bachelor,79682,5,1,3/18/2025,,Active,Yes,58,1,Leeds,5016
+1482,Matthew Jackson,Female,34,Finance,Accountant,Master,110848,5,2,11/6/2024,,Active,Yes,58,1,Liverpool,5004
+1483,Sarah Johnson,Female,50,Finance,Financial Analyst,MBA,79720,2,8,6/10/2018,,Active,No,37,2,Birmingham,5013
+1484,Isabella King,Female,29,Operations,Operations Supervisor,Master,102378,5,1,2/20/2025,,Active,Yes,42,1,Liverpool,5009
+1485,Ava Harris,Female,59,IT,Data Analyst,Bachelor,117393,1,3,11/2/2023,,Active,Yes,33,3,Leeds,5001
+1486,Mia Lewis,Female,46,Sales,Sales Manager,Bachelor,72011,2,7,8/9/2019,,Active,Yes,51,3,Leeds,5003
+1487,Isabella Harris,Male,41,Sales,Sales Executive,Master,95374,5,9,7/28/2017,,Active,No,27,1,Liverpool,5019
+1488,Benjamin Wilson,Male,42,IT,System Administrator,Bachelor,66988,3,4,10/17/2022,,Active,No,42,3,Manchester,5020
+1489,David King,Female,45,IT,Software Engineer,Master,74754,1,12,7/11/2014,,Active,No,46,4,Manchester,5020
+1490,David Scott,Male,59,Sales,Sales Associate,Master,95981,2,3,4/11/2023,,Active,No,60,1,Birmingham,5017
+1491,Charlotte Clark,Female,49,Marketing,Marketing Analyst,MBA,107550,4,4,2/10/2022,,Active,Yes,11,5,Manchester,5019
+1492,Isabella Green,Female,35,Marketing,Marketing Analyst,MBA,47848,5,6,6/25/2020,,Active,Yes,33,4,Manchester,5008
+1493,David Anderson,Male,41,IT,System Administrator,Master,77623,2,7,3/15/2019,,Active,No,53,5,Manchester,5013
+1494,Ava Walker,Male,29,HR,HR Executive,MBA,97164,4,12,4/22/2014,,Active,Yes,22,2,Birmingham,5005
+1495,Sarah Hall,Male,38,Finance,Financial Analyst,Bachelor,51000,3,2,10/9/2024,,Active,No,14,4,Birmingham,5003
+1496,Matthew Wilson,Female,30,HR,Recruitment Specialist,MBA,116076,5,14,7/5/2012,,Active,No,41,1,Manchester,5020
+1497,Sophia Lewis,Male,42,Finance,Financial Analyst,Bachelor,54000,2,3,2/8/2023,,Active,Yes,27,4,Liverpool,5009
+1498,Emma Harris,Male,53,Operations,Operations Supervisor,Master,102240,2,8,5/28/2018,,Active,No,60,2,Birmingham,5016
+1499,Sarah Johnson,Female,41,Sales,Sales Associate,MBA,71414,3,2,6/23/2024,4/8/2032,Terminated,No,29,3,London,5018
+1500,William White,Male,50,IT,Data Analyst,Bachelor,78983,2,16,3/6/2010,8/1/2015,Terminated,Yes,38,3,Liverpool,5002
+1501,Ethan Lewis,Female,27,IT,Data Analyst,Bachelor,74205,5,6,7/26/2020,,Active,Yes,32,4,Leeds,5018
+1502,Olivia Walker,Female,51,Marketing,Digital Marketing Manager,Bachelor,40403,4,16,8/13/2010,,Active,Yes,50,3,Birmingham,5019
+1503,Michael Green,Male,29,HR,Recruitment Specialist,Master,81864,4,11,8/7/2015,,Active,No,57,2,Birmingham,5006
+1504,Olivia Clark,Female,40,HR,HR Executive,MBA,69423,1,15,11/23/2011,,Active,Yes,45,5,Manchester,5003
+1505,Sarah Clark,Female,34,Finance,Accountant,Master,118694,3,1,9/23/2025,,Active,Yes,15,3,Manchester,5019
+1506,Daniel Hall,Male,22,Marketing,Marketing Specialist,Bachelor,66626,2,5,10/17/2021,,Active,No,28,4,Liverpool,5005
+1507,James Lewis,Female,35,Operations,Operations Manager,Master,59129,1,12,11/1/2014,1/3/2019,Terminated,No,26,2,Leeds,5015
+1508,David Smith,Male,45,Operations,Operations Analyst,Bachelor,82368,4,1,5/7/2025,,Active,Yes,55,4,Liverpool,5020
+1509,Ethan Thomas,Female,26,Sales,Sales Manager,Master,119478,5,4,6/29/2022,,Active,Yes,10,3,Leeds,5020
+1510,Isabella Johnson,Female,41,IT,Software Engineer,Master,62264,5,1,1/20/2025,,Active,No,31,4,Manchester,5003
+1511,Ethan Johnson,Female,55,IT,Software Engineer,Master,76831,3,13,3/7/2013,,Active,No,28,3,Leeds,5009
+1512,Emily Jones,Female,49,HR,Recruitment Specialist,MBA,97670,1,9,1/28/2017,,Active,Yes,19,1,Manchester,5006
+1513,Charlotte Wilson,Male,52,Finance,Finance Manager,Bachelor,97870,3,13,9/1/2013,,Active,No,39,4,London,5005
+1514,Olivia Taylor,Male,44,Sales,Sales Associate,MBA,75755,5,12,7/27/2014,,Active,Yes,47,1,Leeds,5019
+1515,Emma Harris,Male,48,Sales,Sales Executive,Master,55989,4,11,7/10/2015,,Active,No,47,1,Birmingham,5005
+1516,Daniel Jackson,Male,27,IT,Data Analyst,Master,45747,5,1,11/15/2025,,Active,No,30,5,Manchester,5007
+1517,Isabella Green,Male,40,Finance,Finance Manager,Bachelor,92279,3,15,3/31/2011,,Active,Yes,25,4,London,5001
+1518,Michael Wilson,Male,32,IT,Senior Developer,Master,96670,3,7,1/10/2019,,Active,Yes,32,1,Birmingham,5017
+1519,Benjamin Green,Male,53,IT,System Administrator,Bachelor,95382,3,8,9/15/2018,,Active,Yes,37,4,London,5002
+1520,Michael Hall,Female,51,Marketing,Digital Marketing Manager,MBA,108770,1,11,1/11/2015,,Active,No,39,4,London,5016
+1521,Sophia Young,Female,31,HR,HR Executive,Master,114519,1,1,5/7/2025,10/13/2035,Terminated,Yes,12,5,London,5017
+1522,Benjamin Jackson,Female,48,Sales,Sales Manager,Master,116751,1,6,6/3/2020,,Active,Yes,17,4,Manchester,5006
+1523,Ava Harris,Female,24,Sales,Sales Associate,MBA,99637,4,7,5/3/2019,,Active,No,31,2,Manchester,5006
+1524,Isabella Smith,Male,60,Finance,Financial Analyst,Master,55293,1,1,2/7/2025,,Active,Yes,51,4,Liverpool,5013
+1525,Alexander White,Female,41,Operations,Operations Manager,Bachelor,57709,1,3,11/1/2023,,Active,Yes,17,1,Manchester,5001
+1526,Charlotte King,Male,52,Marketing,Marketing Specialist,Bachelor,79441,4,13,4/4/2013,,Active,Yes,40,4,London,5004
+1527,Emily Hall,Male,31,Marketing,Marketing Specialist,Master,116706,2,1,10/4/2025,,Active,Yes,28,5,Liverpool,5002
+1528,Charlotte Lewis,Female,22,Sales,Sales Manager,MBA,115846,5,2,2/21/2024,,Active,No,12,4,Liverpool,5016
+1529,Charlotte Scott,Female,36,Marketing,Marketing Analyst,MBA,48324,3,15,5/13/2011,,Active,No,40,1,Liverpool,5020
+1530,Ava Anderson,Female,50,Marketing,Marketing Analyst,Master,97424,2,7,10/14/2019,,Active,Yes,47,3,Leeds,5015
+1531,Charlotte Martin,Male,40,Marketing,Marketing Analyst,Bachelor,67159,3,1,12/15/2025,,Active,Yes,52,4,Manchester,5006
+1532,Charlotte Hall,Male,32,Operations,Operations Analyst,Bachelor,67450,5,5,1/14/2021,,Active,Yes,11,3,Birmingham,5012
+1533,Ethan Lewis,Male,33,Operations,Operations Manager,MBA,69712,1,16,9/19/2010,,Active,Yes,41,3,Birmingham,5012
+1534,Matthew Green,Male,57,Finance,Accountant,Bachelor,46608,4,13,5/23/2013,,Active,No,58,1,London,5020
+1535,Emma Anderson,Male,57,Sales,Sales Manager,Bachelor,78289,4,5,5/18/2021,,Active,No,56,1,Manchester,5012
+1536,Charlotte Smith,Female,30,Sales,Sales Executive,Master,84737,3,12,7/12/2014,,Active,Yes,15,3,Birmingham,5014
+1537,Sophia Jones,Female,37,HR,HR Executive,Master,93648,4,5,11/17/2021,,Active,No,11,4,Manchester,5001
+1538,Olivia Lewis,Male,27,Finance,Financial Analyst,Master,44861,2,9,1/22/2017,,Active,Yes,50,5,Birmingham,5014
+1539,Mia Smith,Female,57,Finance,Finance Manager,MBA,59249,4,1,3/8/2026,,Active,No,51,2,Leeds,5020
+1540,Ava Brown,Female,44,Marketing,Marketing Specialist,MBA,83842,4,7,1/27/2019,,Active,Yes,43,5,Birmingham,5007
+1541,Olivia Smith,Male,54,Operations,Operations Manager,MBA,117660,3,9,1/1/2017,,Active,Yes,59,3,Liverpool,5017
+1542,Mia Wilson,Male,25,Finance,Financial Analyst,MBA,56351,4,11,10/29/2015,,Active,No,46,1,Liverpool,5011
+1543,Isabella Green,Male,59,Operations,Operations Manager,Master,79216,3,1,1/11/2026,,Active,Yes,55,4,Leeds,5008
+1544,Mia Walker,Male,42,Operations,Operations Manager,Bachelor,95796,4,3,1/23/2023,,Active,Yes,15,1,Liverpool,5005
+1545,Matthew Clark,Female,35,IT,System Administrator,Master,116585,4,15,10/2/2011,,Active,No,38,4,Liverpool,5006
+1546,Michael Young,Male,54,HR,Recruitment Specialist,Bachelor,67871,4,6,11/15/2020,,Active,No,12,2,Leeds,5012
+1547,Benjamin White,Male,60,IT,Data Analyst,MBA,60093,1,14,6/22/2012,,Active,No,29,3,Birmingham,5010
+1548,Charlotte Johnson,Female,23,HR,HR Executive,Master,68256,2,13,3/10/2013,,Active,No,10,1,Leeds,5012
+1549,Benjamin Walker,Male,24,IT,Senior Developer,Master,102289,5,6,10/16/2020,,Active,Yes,58,2,Leeds,5015
+1550,Grace Green,Female,50,HR,HR Executive,Master,70516,4,1,4/29/2026,,Active,No,44,1,Liverpool,5009
+1551,Ava King,Male,32,Marketing,Digital Marketing Manager,Bachelor,113315,1,16,7/23/2010,,Active,Yes,49,5,Leeds,5002
+1552,Isabella Taylor,Male,52,Operations,Operations Manager,Master,66975,2,16,6/2/2010,,Active,No,15,5,Leeds,5011
+1553,John Harris,Female,59,Sales,Sales Manager,Bachelor,94386,1,5,1/9/2021,,Active,No,34,3,London,5004
+1554,William Brown,Male,56,HR,HR Manager,Master,93382,2,10,5/26/2016,,Active,Yes,49,3,Manchester,5001
+1555,Charlotte Harris,Male,41,IT,Senior Developer,Master,55855,1,14,3/19/2012,,Active,Yes,25,5,Leeds,5008
+1556,Sarah Harris,Female,54,Operations,Operations Analyst,MBA,93356,1,8,8/21/2018,8/28/2022,Terminated,No,11,4,Manchester,5001
+1557,Isabella Jones,Female,57,Operations,Operations Analyst,MBA,93313,4,1,2/21/2025,,Active,Yes,50,5,Manchester,5005
+1558,Charlotte King,Female,56,HR,HR Executive,Bachelor,40131,4,11,7/2/2015,,Active,No,51,2,London,5002
+1559,Alexander Martin,Female,39,Operations,Operations Supervisor,Bachelor,116697,5,11,8/18/2015,,Active,No,12,2,Leeds,5019
+1560,Michael King,Male,41,Sales,Sales Manager,Master,67636,5,8,11/13/2018,,Active,No,53,3,Birmingham,5015
+1561,Daniel Green,Female,37,Marketing,Marketing Analyst,Bachelor,57527,1,9,3/19/2017,,Active,No,10,1,Manchester,5014
+1562,David King,Female,47,Operations,Operations Manager,MBA,98350,1,15,10/27/2011,,Active,No,34,5,Birmingham,5013
+1563,James Walker,Male,22,Sales,Sales Executive,Bachelor,42592,3,6,5/18/2020,,Active,No,22,1,Leeds,5010
+1564,Emily Green,Male,36,IT,Software Engineer,Bachelor,65701,4,8,2/21/2018,,Active,Yes,27,5,Leeds,5016
+1565,Grace Scott,Male,57,HR,HR Manager,Bachelor,117091,2,2,10/19/2024,,Active,Yes,18,3,Leeds,5008
+1566,Isabella Green,Female,34,Marketing,Marketing Analyst,MBA,113415,4,16,7/9/2010,4/16/2019,Terminated,Yes,37,1,Birmingham,5014
+1567,Emily Martin,Female,39,Sales,Sales Associate,Bachelor,69431,1,1,4/3/2025,,Active,No,36,5,Liverpool,5011
+1568,Benjamin Smith,Male,47,HR,Recruitment Specialist,Bachelor,95550,1,9,7/4/2017,,Active,Yes,22,2,Birmingham,5010
+1569,John Scott,Male,28,Sales,Sales Associate,Master,72821,2,6,10/6/2020,,Active,Yes,40,2,Birmingham,5002
+1570,Grace Walker,Female,55,HR,HR Manager,MBA,98517,5,15,8/21/2011,,Active,Yes,15,1,London,5013
+1571,Sarah White,Female,26,HR,Recruitment Specialist,MBA,96602,1,15,5/23/2011,5/6/2017,Terminated,Yes,53,1,Leeds,5002
+1572,Charlotte Thomas,Female,46,IT,Data Analyst,Master,90321,4,14,2/25/2012,,Active,No,49,5,London,5011
+1573,Emma Wilson,Male,51,Operations,Operations Manager,MBA,48853,5,9,5/12/2017,,Active,Yes,46,2,Leeds,5009
+1574,Olivia Thomas,Female,48,IT,Software Engineer,Bachelor,47928,2,1,4/3/2026,,Active,No,47,4,Leeds,5012
+1575,Ava Green,Female,59,Operations,Operations Analyst,Master,88343,1,13,4/7/2013,,Active,Yes,13,2,Leeds,5018
+1576,James Brown,Male,49,Finance,Finance Manager,Bachelor,102354,4,12,5/20/2014,7/25/2022,Terminated,No,47,5,Birmingham,5020
+1577,Sarah Hall,Female,48,Finance,Financial Analyst,Bachelor,69232,2,13,8/22/2013,,Active,No,49,2,Manchester,5016
+1578,John Martin,Female,46,HR,HR Manager,Bachelor,86908,1,8,12/24/2018,,Active,Yes,19,3,Liverpool,5007
+1579,Olivia Thomas,Female,24,Sales,Sales Manager,MBA,62843,3,12,6/20/2014,,Active,Yes,21,2,London,5006
+1580,Emma Harris,Female,28,Sales,Sales Executive,Master,99795,2,1,3/12/2025,,Active,No,33,2,Leeds,5020
+1581,Michael Anderson,Female,26,Sales,Sales Executive,MBA,89570,3,13,3/29/2013,,Active,No,48,4,Manchester,5002
+1582,Sarah Jackson,Male,56,Finance,Financial Analyst,MBA,116556,4,13,5/2/2013,,Active,Yes,56,1,Liverpool,5020
+1583,Matthew Martin,Male,32,Operations,Operations Analyst,MBA,100852,2,8,9/15/2018,,Active,No,55,3,Leeds,5016
+1584,Benjamin Johnson,Female,52,Finance,Financial Analyst,Bachelor,66607,4,3,1/14/2023,,Active,Yes,35,2,Birmingham,5014
+1585,David Jones,Female,58,HR,HR Manager,Master,98262,5,8,5/23/2018,,Active,No,24,5,London,5015
+1586,Mia Hall,Female,49,IT,Senior Developer,Master,90118,1,6,6/27/2020,,Active,Yes,38,2,Birmingham,5003
+1587,David Jackson,Female,27,Finance,Financial Analyst,Bachelor,55543,1,5,4/3/2021,,Active,No,12,5,Manchester,5011
+1588,William Anderson,Male,43,Finance,Accountant,MBA,58070,5,10,10/15/2016,,Active,No,10,3,Birmingham,5012
+1589,Matthew Jones,Female,47,Operations,Operations Analyst,Bachelor,69743,2,2,9/12/2024,,Active,No,24,5,Leeds,5018
+1590,James Lewis,Female,51,Finance,Accountant,Master,67470,4,15,12/5/2011,,Active,No,45,1,Birmingham,5005
+1591,Mia Harris,Male,41,Marketing,Marketing Specialist,Master,95799,4,16,3/21/2010,,Active,No,30,5,London,5019
+1592,Grace Green,Male,30,HR,Recruitment Specialist,Master,89980,2,9,5/29/2017,,Active,No,14,5,Liverpool,5007
+1593,Ava Brown,Female,28,Finance,Financial Analyst,Bachelor,112470,2,4,10/10/2022,12/9/2030,Terminated,Yes,54,5,Liverpool,5001
+1594,Sophia White,Male,34,Sales,Sales Associate,MBA,49172,4,8,8/28/2018,,Active,Yes,33,5,London,5006
+1595,Isabella Lewis,Female,48,IT,System Administrator,MBA,49012,4,13,7/10/2013,12/20/2015,Terminated,Yes,18,2,Birmingham,5014
+1596,James Young,Female,32,Operations,Operations Supervisor,MBA,100156,3,4,11/25/2022,6/27/2030,Terminated,Yes,10,2,Liverpool,5003
+1597,Benjamin Hall,Female,60,HR,HR Executive,Master,115514,1,5,10/17/2021,,Active,Yes,28,4,Birmingham,5010
+1598,Grace Lewis,Female,33,IT,System Administrator,Master,64044,5,11,8/3/2015,,Active,Yes,35,1,Manchester,5006
+1599,James Hall,Female,56,Finance,Finance Manager,MBA,55889,3,2,12/14/2024,10/12/2033,Terminated,Yes,58,1,Leeds,5011
+1600,Sarah Walker,Female,50,HR,HR Manager,Bachelor,100542,4,11,9/2/2015,,Active,No,57,4,Manchester,5013
+1601,Michael Harris,Male,22,Finance,Accountant,MBA,100849,4,14,7/28/2012,,Active,No,14,1,Leeds,5008
+1602,Olivia Smith,Female,30,IT,Data Analyst,Bachelor,78554,1,10,4/5/2016,,Active,No,20,1,London,5009
+1603,Sarah King,Male,50,Finance,Financial Analyst,Master,46259,5,13,12/28/2013,,Active,Yes,34,3,Liverpool,5002
+1604,Sophia Anderson,Male,25,IT,Data Analyst,Bachelor,95270,1,12,7/11/2014,9/22/2019,Terminated,Yes,31,2,London,5008
+1605,Matthew Wilson,Male,32,Marketing,Marketing Analyst,Master,113669,2,13,9/30/2013,,Active,Yes,44,4,Liverpool,5004
+1606,John Clark,Male,35,Sales,Sales Associate,Master,41570,4,9,12/31/2017,,Active,Yes,39,2,London,5009
+1607,Grace Hall,Female,24,Sales,Sales Executive,MBA,110278,5,12,11/26/2014,,Active,Yes,26,1,Leeds,5011
+1608,Ethan Hall,Female,30,Finance,Financial Analyst,Master,42313,5,13,12/7/2013,,Active,No,34,5,Manchester,5017
+1609,Emma White,Male,36,Sales,Sales Executive,MBA,96164,2,3,10/29/2023,,Active,Yes,13,2,Birmingham,5016
+1610,Sarah Thomas,Female,34,HR,Recruitment Specialist,MBA,98160,3,8,6/6/2018,,Active,Yes,27,3,London,5017
+1611,Ethan Harris,Female,40,Sales,Sales Executive,Bachelor,110688,1,11,2/20/2015,,Active,Yes,53,2,Leeds,5013
+1612,Emily Brown,Female,33,IT,Software Engineer,Bachelor,58550,2,2,2/16/2024,,Active,Yes,15,2,Leeds,5018
+1613,Daniel White,Male,37,Operations,Operations Manager,MBA,65891,2,15,10/3/2011,,Active,No,21,5,Manchester,5010
+1614,Emily Brown,Female,58,IT,Senior Developer,Master,89508,2,2,4/3/2024,,Active,No,38,4,Leeds,5020
+1615,Charlotte Brown,Female,31,IT,Senior Developer,MBA,110411,2,16,6/12/2010,,Active,Yes,26,4,Liverpool,5010
+1616,David Harris,Female,40,IT,Software Engineer,MBA,101506,2,4,8/11/2022,,Active,Yes,22,1,London,5017
+1617,Mia Clark,Female,53,IT,System Administrator,Master,117110,1,7,4/30/2019,8/25/2028,Terminated,No,12,1,Liverpool,5019
+1618,Mia Young,Male,34,IT,System Administrator,MBA,88258,1,11,9/23/2015,,Active,No,37,2,Manchester,5016
+1619,Michael Jackson,Male,45,Marketing,Digital Marketing Manager,Master,59315,3,1,11/6/2025,,Active,Yes,48,5,Manchester,5001
+1620,Benjamin Brown,Male,27,Marketing,Digital Marketing Manager,Bachelor,95436,2,1,12/17/2025,6/2/2031,Terminated,No,26,3,Leeds,5018
+1621,David Wilson,Female,59,Finance,Accountant,MBA,85140,2,7,3/26/2019,,Active,No,57,2,Liverpool,5010
+1622,Charlotte Young,Male,32,IT,System Administrator,MBA,77793,4,16,1/13/2010,,Active,Yes,21,3,Manchester,5005
+1623,Benjamin Anderson,Male,53,HR,HR Manager,Bachelor,47730,2,5,4/10/2021,4/29/2027,Terminated,Yes,26,4,Liverpool,5020
+1624,Emma Jackson,Male,32,Sales,Sales Executive,Master,43888,5,10,7/29/2016,,Active,Yes,40,4,London,5001
+1625,Sarah Wilson,Male,39,Sales,Sales Executive,MBA,40951,4,2,12/3/2024,,Active,No,41,4,Birmingham,5020
+1626,Ethan Thomas,Female,43,Finance,Finance Manager,MBA,92228,4,1,4/17/2025,,Active,Yes,32,3,London,5001
+1627,Emma Young,Female,47,Marketing,Marketing Analyst,MBA,72576,3,13,2/11/2013,,Active,No,49,4,Leeds,5014
+1628,Mia Johnson,Male,22,Marketing,Digital Marketing Manager,Master,98236,2,9,3/24/2017,,Active,No,35,5,London,5012
+1629,Alexander White,Female,52,Marketing,Digital Marketing Manager,Bachelor,58764,5,1,9/9/2025,12/3/2034,Terminated,Yes,18,4,London,5010
+1630,Isabella Thomas,Female,32,IT,Software Engineer,Bachelor,62338,1,14,8/5/2012,,Active,Yes,37,1,Manchester,5011
+1631,Emily Wilson,Female,39,HR,Recruitment Specialist,Bachelor,110063,4,1,2/17/2026,,Active,Yes,60,3,Manchester,5019
+1632,Alexander King,Male,43,IT,System Administrator,Bachelor,69301,3,1,2/3/2026,,Active,Yes,28,1,London,5003
+1633,Michael Harris,Female,59,HR,HR Executive,MBA,40220,3,14,8/9/2012,,Active,Yes,47,5,Manchester,5013
+1634,Matthew Green,Female,42,Finance,Accountant,Bachelor,53970,4,1,3/27/2025,8/26/2027,Terminated,Yes,44,4,Birmingham,5005
+1635,Grace White,Female,36,IT,Software Engineer,MBA,44501,5,1,4/2/2025,,Active,No,29,5,London,5009
+1636,Alexander Johnson,Female,35,IT,Senior Developer,Bachelor,67605,2,10,7/15/2016,,Active,Yes,59,2,Liverpool,5013
+1637,Charlotte Hall,Female,32,Sales,Sales Manager,Master,91257,1,4,4/16/2022,,Active,No,28,2,Leeds,5013
+1638,Sarah White,Male,30,Finance,Finance Manager,MBA,61455,5,3,1/7/2023,,Active,Yes,38,4,Birmingham,5005
+1639,John Martin,Male,35,Marketing,Digital Marketing Manager,MBA,53362,2,12,5/22/2014,,Active,No,37,2,London,5004
+1640,Matthew Harris,Female,52,HR,Recruitment Specialist,Master,59473,4,15,3/6/2011,,Active,Yes,12,1,Manchester,5013
+1641,Alexander Brown,Female,41,Marketing,Marketing Analyst,MBA,90082,3,3,5/16/2023,9/9/2031,Terminated,No,33,1,London,5004
+1642,Matthew Thomas,Male,29,IT,Data Analyst,MBA,115101,5,2,5/21/2024,,Active,No,27,1,Leeds,5006
+1643,Benjamin Jones,Female,52,Marketing,Marketing Specialist,Master,48322,5,1,10/5/2025,,Active,Yes,35,1,Liverpool,5018
+1644,Emma Anderson,Female,26,Operations,Operations Supervisor,Bachelor,63680,5,3,2/12/2023,,Active,Yes,10,5,Liverpool,5011
+1645,Olivia Brown,Male,24,HR,Recruitment Specialist,Master,44588,1,4,11/25/2022,,Active,Yes,42,3,Birmingham,5018
+1646,Sarah Young,Male,49,Marketing,Marketing Analyst,MBA,110005,4,16,1/1/2010,,Active,Yes,46,4,Birmingham,5017
+1647,Emma Johnson,Female,60,Operations,Operations Manager,Bachelor,64651,2,5,6/14/2021,,Active,No,23,2,Leeds,5018
+1648,Grace Lewis,Male,59,Finance,Financial Analyst,MBA,73419,3,10,3/22/2016,,Active,No,51,2,Liverpool,5015
+1649,Isabella Anderson,Male,38,Marketing,Marketing Specialist,MBA,75310,2,7,7/17/2019,2/22/2022,Terminated,No,46,5,Leeds,5006
+1650,Grace Thomas,Female,31,Finance,Financial Analyst,Master,56334,5,7,9/23/2019,,Active,Yes,53,5,Liverpool,5003
+1651,Michael Thomas,Female,27,Finance,Finance Manager,Bachelor,52838,4,9,6/25/2017,,Active,Yes,34,1,London,5006
+1652,Benjamin White,Female,59,IT,Senior Developer,MBA,52984,1,14,2/22/2012,,Active,Yes,30,4,Manchester,5012
+1653,Matthew Jones,Female,52,Operations,Operations Supervisor,Bachelor,58700,4,14,11/11/2012,,Active,No,13,3,Manchester,5020
+1654,Daniel Young,Female,51,HR,HR Executive,Master,96068,5,7,11/5/2019,10/18/2029,Terminated,Yes,29,1,Birmingham,5014
+1655,Sophia Brown,Female,27,Marketing,Marketing Specialist,MBA,47525,1,15,10/14/2011,,Active,No,45,4,London,5014
+1656,Isabella Wilson,Male,52,IT,System Administrator,Bachelor,64927,1,5,7/20/2021,,Active,No,54,5,Birmingham,5008
+1657,Matthew Thomas,Male,60,IT,Software Engineer,Bachelor,88110,2,13,10/12/2013,,Active,No,13,4,Liverpool,5013
+1658,Isabella Wilson,Male,45,Sales,Sales Manager,Master,103324,3,9,7/31/2017,5/19/2021,Terminated,No,23,1,Leeds,5013
+1659,Sarah Walker,Male,41,Marketing,Digital Marketing Manager,Master,47536,3,5,7/25/2021,,Active,Yes,49,4,Birmingham,5010
+1660,Olivia Clark,Female,28,Sales,Sales Manager,Bachelor,53282,4,9,11/4/2017,,Active,No,22,1,Leeds,5017
+1661,William Thomas,Male,48,Sales,Sales Manager,Master,89061,3,6,12/6/2020,,Active,No,37,2,Leeds,5009
+1662,Mia Lewis,Male,50,Marketing,Marketing Specialist,Master,66013,1,7,11/9/2019,,Active,Yes,28,1,Manchester,5013
+1663,Emily Jackson,Female,43,Sales,Sales Executive,Master,104103,5,13,8/6/2013,,Active,No,53,2,Birmingham,5013
+1664,Michael Jones,Female,30,Sales,Sales Manager,MBA,41788,2,14,6/2/2012,,Active,Yes,53,3,Liverpool,5020
+1665,David Lewis,Male,49,IT,Software Engineer,MBA,59987,5,10,6/29/2016,,Active,Yes,25,3,London,5009
+1666,Emma Young,Male,49,HR,Recruitment Specialist,Bachelor,64729,5,6,8/18/2020,,Active,Yes,24,1,Manchester,5013
+1667,Grace Anderson,Male,39,HR,HR Manager,Bachelor,89853,4,13,4/12/2013,,Active,No,54,2,Manchester,5011
+1668,Sarah White,Female,52,Sales,Sales Executive,Master,87654,3,5,6/8/2021,,Active,No,55,4,Manchester,5011
+1669,Ethan Anderson,Male,33,Sales,Sales Manager,Master,76721,5,16,1/5/2010,,Active,Yes,37,2,Birmingham,5016
+1670,John King,Female,43,Finance,Financial Analyst,Master,87260,3,14,7/2/2012,,Active,No,25,3,Manchester,5019
+1671,Grace Wilson,Female,27,Sales,Sales Executive,MBA,64960,2,14,12/4/2012,,Active,No,16,1,Leeds,5020
+1672,Isabella Jones,Female,41,Marketing,Marketing Specialist,Bachelor,65127,4,6,8/20/2020,11/25/2023,Terminated,No,58,5,Birmingham,5012
+1673,Matthew Young,Female,29,IT,Data Analyst,Bachelor,118532,3,15,7/9/2011,,Active,Yes,28,1,Leeds,5002
+1674,Matthew Brown,Male,47,IT,Software Engineer,Master,106752,4,1,5/11/2025,,Active,No,35,5,Birmingham,5007
+1675,John Young,Male,22,HR,HR Executive,MBA,108822,3,4,10/29/2022,,Active,No,24,3,Birmingham,5018
+1676,Ava Johnson,Male,32,HR,Recruitment Specialist,Bachelor,76406,2,15,1/9/2011,,Active,No,60,1,Manchester,5007
+1677,Mia Harris,Male,22,Marketing,Marketing Specialist,MBA,111994,3,9,10/17/2017,,Active,Yes,36,5,Birmingham,5011
+1678,William Taylor,Male,22,Finance,Finance Manager,Bachelor,110436,5,12,12/2/2014,,Active,Yes,56,4,Birmingham,5020
+1679,Benjamin Clark,Male,50,HR,HR Manager,Master,70372,4,9,4/10/2017,,Active,No,19,4,London,5016
+1680,Emily Taylor,Male,51,HR,Recruitment Specialist,Master,42758,3,13,12/13/2013,,Active,Yes,21,4,Leeds,5007
+1681,Alexander Wilson,Male,31,Sales,Sales Associate,MBA,57995,1,7,7/26/2019,,Active,Yes,34,4,London,5004
+1682,William Jones,Male,24,HR,Recruitment Specialist,MBA,41769,1,11,7/28/2015,,Active,Yes,44,3,London,5007
+1683,Ava Harris,Male,52,Operations,Operations Analyst,Bachelor,71956,1,7,12/19/2019,,Active,No,50,5,London,5001
+1684,Charlotte Jones,Male,28,Operations,Operations Manager,Bachelor,43145,2,10,8/27/2016,,Active,No,34,2,Birmingham,5010
+1685,Emma Hall,Male,46,Marketing,Marketing Specialist,Bachelor,69428,1,1,1/13/2026,,Active,No,32,1,Leeds,5011
+1686,Olivia Lewis,Male,45,Sales,Sales Associate,Master,118592,2,16,12/22/2010,,Active,No,19,3,Leeds,5010
+1687,William Brown,Female,28,Finance,Financial Analyst,Bachelor,59213,3,5,3/13/2021,,Active,Yes,34,4,Liverpool,5003
+1688,David Harris,Male,58,IT,Software Engineer,Bachelor,90465,3,1,4/20/2026,,Active,No,41,4,Liverpool,5014
+1689,Isabella Hall,Female,30,Marketing,Digital Marketing Manager,MBA,104566,5,11,7/8/2015,,Active,Yes,34,1,Leeds,5014
+1690,John Martin,Male,27,HR,Recruitment Specialist,Master,57510,1,8,2/11/2018,,Active,Yes,32,3,Manchester,5010
+1691,Sophia Johnson,Female,31,Operations,Operations Supervisor,Bachelor,55366,2,7,6/12/2019,,Active,No,56,1,Liverpool,5012
+1692,Grace Taylor,Male,28,Marketing,Marketing Specialist,Bachelor,87873,2,3,1/17/2023,,Active,Yes,25,1,London,5019
+1693,Matthew White,Female,31,HR,HR Executive,Master,84215,4,6,7/15/2020,,Active,Yes,28,1,Manchester,5002
+1694,Alexander Lewis,Male,60,HR,Recruitment Specialist,Master,112634,3,5,4/15/2021,,Active,No,55,2,Liverpool,5006
+1695,James Clark,Female,27,Operations,Operations Supervisor,Bachelor,68692,4,8,6/20/2018,11/13/2020,Terminated,Yes,57,5,Leeds,5003
+1696,Alexander Taylor,Female,52,Finance,Financial Analyst,Master,95603,2,2,8/21/2024,,Active,No,16,1,London,5012
+1697,Emma Brown,Female,23,HR,HR Manager,MBA,41438,3,10,4/30/2016,,Active,Yes,45,2,London,5008
+1698,Emily Johnson,Female,27,Operations,Operations Manager,Master,52217,3,4,9/1/2022,,Active,Yes,32,3,Liverpool,5017
+1699,Michael Wilson,Male,42,IT,Senior Developer,Master,106005,1,1,4/11/2026,,Active,Yes,11,5,Liverpool,5016
+1700,David Brown,Male,40,HR,Recruitment Specialist,Bachelor,68265,2,13,5/26/2013,,Active,Yes,42,5,Leeds,5017
+1701,Grace Lewis,Female,50,HR,HR Manager,MBA,90807,2,9,8/9/2017,,Active,Yes,49,5,London,5005
+1702,Ava King,Female,28,Sales,Sales Executive,Master,52335,4,13,3/14/2013,,Active,No,20,3,Manchester,5003
+1703,Olivia Walker,Female,58,Finance,Finance Manager,Master,73557,4,9,12/4/2017,,Active,Yes,17,5,Liverpool,5002
+1704,Michael Walker,Female,40,IT,Senior Developer,MBA,81110,3,7,3/5/2019,,Active,Yes,53,4,Leeds,5015
+1705,Sophia King,Female,24,Operations,Operations Manager,Bachelor,53801,3,2,6/10/2024,,Active,No,20,5,Liverpool,5003
+1706,Daniel Walker,Male,46,IT,System Administrator,Bachelor,51248,2,1,1/3/2025,,Active,Yes,35,4,Manchester,5013
+1707,James Hall,Female,26,Finance,Financial Analyst,Master,99582,1,9,9/6/2017,2/18/2024,Terminated,Yes,40,2,Manchester,5011
+1708,Charlotte Hall,Male,60,IT,Software Engineer,Bachelor,67720,1,15,5/27/2011,6/14/2016,Terminated,No,27,3,Manchester,5003
+1709,Daniel Lewis,Male,26,Finance,Accountant,Bachelor,74006,2,7,2/1/2019,,Active,Yes,15,4,Birmingham,5010
+1710,Isabella Taylor,Male,34,Finance,Accountant,Master,86490,5,7,5/27/2019,,Active,No,10,5,Leeds,5007
+1711,Ethan Smith,Male,59,Operations,Operations Manager,Master,59331,4,13,3/30/2013,,Active,No,17,4,Birmingham,5017
+1712,Benjamin Wilson,Male,50,HR,HR Manager,Bachelor,64596,4,2,3/24/2024,,Active,Yes,48,4,Manchester,5012
+1713,Mia Smith,Male,34,Marketing,Marketing Analyst,Master,105809,1,4,12/9/2022,2/2/2028,Terminated,No,51,4,Liverpool,5014
+1714,Ethan Wilson,Female,44,Operations,Operations Manager,Master,96149,3,7,7/21/2019,,Active,Yes,45,5,Manchester,5018
+1715,Charlotte White,Female,46,Finance,Accountant,MBA,53005,1,2,10/17/2024,,Active,Yes,15,1,Leeds,5014
+1716,Daniel Young,Male,53,Marketing,Digital Marketing Manager,Bachelor,77998,4,3,12/29/2023,2/9/2026,Terminated,Yes,24,4,Leeds,5013
+1717,Daniel Lewis,Male,34,IT,System Administrator,Bachelor,89105,2,14,10/16/2012,,Active,No,27,3,Birmingham,5014
+1718,Michael Martin,Male,22,IT,Senior Developer,Master,62336,5,16,9/25/2010,,Active,No,25,5,Liverpool,5007
+1719,Alexander Taylor,Female,25,Operations,Operations Analyst,Master,107800,2,7,8/17/2019,,Active,No,24,1,Manchester,5017
+1720,Isabella Taylor,Male,58,IT,Senior Developer,Bachelor,52223,1,2,1/26/2024,6/16/2034,Terminated,Yes,37,1,Leeds,5005
+1721,Michael Walker,Male,56,Sales,Sales Associate,MBA,86939,2,4,10/29/2022,,Active,Yes,51,2,Birmingham,5007
+1722,David Jones,Male,46,Finance,Accountant,Bachelor,115937,1,2,10/14/2024,,Active,Yes,39,5,London,5004
+1723,Emily Martin,Male,40,Finance,Financial Analyst,Master,53195,4,12,1/19/2014,,Active,Yes,36,1,Liverpool,5003
+1724,Daniel Taylor,Male,48,IT,Software Engineer,Master,41329,2,9,1/12/2017,,Active,Yes,17,3,Birmingham,5016
+1725,Grace Smith,Male,32,Operations,Operations Supervisor,Bachelor,107894,5,11,9/16/2015,11/13/2018,Terminated,Yes,23,3,London,5007
+1726,Michael Jackson,Male,42,HR,HR Executive,Master,66114,1,12,12/6/2014,,Active,No,55,5,Birmingham,5015
+1727,Olivia Anderson,Female,49,Operations,Operations Supervisor,MBA,76842,4,8,12/21/2018,10/10/2022,Terminated,Yes,47,5,Birmingham,5006
+1728,William Harris,Male,53,IT,Data Analyst,MBA,90206,4,6,1/3/2020,,Active,Yes,46,3,Birmingham,5003
+1729,Charlotte White,Female,32,Sales,Sales Associate,MBA,109533,3,5,6/21/2021,,Active,No,11,1,Manchester,5011
+1730,Mia Martin,Female,33,Finance,Financial Analyst,Master,56030,1,11,7/3/2015,,Active,No,54,1,Birmingham,5007
+1731,Alexander White,Female,58,Finance,Accountant,Bachelor,109109,2,11,3/21/2015,,Active,Yes,45,3,Leeds,5003
+1732,Sarah Hall,Female,49,Finance,Finance Manager,Bachelor,75968,4,9,3/7/2017,,Active,Yes,17,4,Manchester,5020
+1733,Ava Smith,Female,59,IT,Data Analyst,Master,77272,2,11,4/21/2015,,Active,No,12,5,Leeds,5002
+1734,Charlotte White,Female,23,Sales,Sales Manager,Master,85327,4,6,7/16/2020,,Active,Yes,45,3,Liverpool,5020
+1735,Emma Martin,Male,47,Finance,Accountant,Bachelor,43838,2,1,8/15/2025,2/25/2032,Terminated,Yes,10,2,London,5011
+1736,Mia King,Female,36,HR,HR Manager,MBA,46880,3,15,12/23/2011,,Active,Yes,17,1,Birmingham,5003
+1737,Alexander Jackson,Female,43,Marketing,Digital Marketing Manager,Bachelor,58056,5,3,9/29/2023,,Active,No,17,2,Birmingham,5005
+1738,Sophia Scott,Female,50,Marketing,Marketing Analyst,MBA,104238,3,14,9/29/2012,,Active,No,59,4,Manchester,5003
+1739,Sophia Anderson,Female,40,Marketing,Digital Marketing Manager,Bachelor,49849,4,15,11/10/2011,,Active,Yes,23,1,Manchester,5015
+1740,Benjamin Young,Female,34,IT,Senior Developer,Master,99509,2,14,5/6/2012,,Active,Yes,18,2,Birmingham,5013
+1741,William Lewis,Female,54,HR,HR Manager,MBA,80258,5,8,12/23/2018,,Active,Yes,19,4,London,5004
+1742,Emily Young,Male,23,IT,System Administrator,Master,74809,1,12,3/13/2014,,Active,Yes,32,4,Manchester,5005
+1743,Daniel Jackson,Female,54,IT,Senior Developer,Bachelor,46440,4,5,5/23/2021,,Active,No,22,3,Manchester,5013
+1744,Matthew Lewis,Male,60,Finance,Financial Analyst,MBA,46536,2,5,11/17/2021,,Active,Yes,24,1,London,5002
+1745,Sophia Green,Female,37,Sales,Sales Associate,MBA,93026,4,5,12/8/2021,,Active,No,16,2,Birmingham,5016
+1746,Grace White,Male,32,HR,Recruitment Specialist,Bachelor,52352,2,9,10/18/2017,,Active,No,57,3,Manchester,5006
+1747,Daniel Jones,Female,26,HR,HR Manager,MBA,102206,4,12,3/15/2014,,Active,No,11,2,Birmingham,5003
+1748,John Hall,Male,22,Operations,Operations Manager,Master,54337,1,9,11/24/2017,6/8/2025,Terminated,Yes,46,3,Manchester,5017
+1749,Ethan Walker,Male,31,Sales,Sales Manager,MBA,85977,5,14,3/30/2012,,Active,No,52,4,Birmingham,5012
+1750,Matthew Green,Female,22,Finance,Finance Manager,Bachelor,75381,5,10,10/2/2016,,Active,Yes,19,4,Manchester,5005
+1751,Charlotte Martin,Female,53,Sales,Sales Executive,MBA,51701,2,11,6/25/2015,,Active,No,50,1,Birmingham,5018
+1752,Ethan Clark,Female,55,HR,Recruitment Specialist,Master,76208,3,11,12/14/2015,11/10/2020,Terminated,Yes,12,5,Leeds,5011
+1753,Mia White,Male,49,IT,Data Analyst,Bachelor,105395,2,4,9/17/2022,8/5/2032,Terminated,No,53,2,Leeds,5010
+1754,Ava Smith,Male,41,IT,System Administrator,Bachelor,68485,3,10,6/19/2016,,Active,Yes,13,4,Birmingham,5001
+1755,Michael Martin,Female,44,Marketing,Marketing Analyst,MBA,113498,2,16,1/6/2010,,Active,Yes,55,3,Manchester,5007
+1756,Emily Martin,Female,59,Sales,Sales Executive,MBA,90625,4,10,7/10/2016,,Active,No,16,3,Birmingham,5020
+1757,Ethan Scott,Female,33,Operations,Operations Manager,MBA,66149,3,7,10/11/2019,,Active,Yes,36,5,Manchester,5010
+1758,Isabella Taylor,Female,27,Finance,Finance Manager,Master,52588,2,4,9/17/2022,11/17/2028,Terminated,No,54,3,Leeds,5012
+1759,Charlotte Walker,Female,44,IT,Data Analyst,MBA,43463,4,6,6/18/2020,,Active,Yes,58,2,Leeds,5010
+1760,Isabella Scott,Male,59,Operations,Operations Analyst,Bachelor,91466,2,8,5/15/2018,,Active,No,52,1,Liverpool,5017
+1761,Emma Harris,Female,25,Sales,Sales Associate,Bachelor,78086,5,15,3/25/2011,,Active,No,54,3,London,5004
+1762,Emily Jones,Male,35,Operations,Operations Manager,MBA,60286,3,13,3/26/2013,,Active,No,56,1,Liverpool,5020
+1763,Emma Young,Male,29,Sales,Sales Executive,Bachelor,66777,1,16,1/1/2010,,Active,No,11,5,Liverpool,5013
+1764,Olivia Thomas,Male,29,Finance,Accountant,Master,97557,5,7,1/28/2019,,Active,Yes,37,2,London,5006
+1765,Isabella Anderson,Male,37,HR,HR Executive,Master,78015,3,5,6/22/2021,,Active,Yes,47,4,Birmingham,5009
+1766,Charlotte Jones,Female,46,Marketing,Marketing Specialist,Master,99910,1,14,5/29/2012,,Active,No,10,5,Birmingham,5002
+1767,Daniel Jackson,Female,24,Finance,Financial Analyst,Bachelor,86890,5,13,2/15/2013,,Active,Yes,32,5,Liverpool,5017
+1768,Benjamin Harris,Male,33,Marketing,Marketing Analyst,MBA,58355,3,13,5/25/2013,,Active,No,35,1,Liverpool,5013
+1769,Matthew Young,Female,60,Marketing,Marketing Analyst,Bachelor,82477,5,12,1/17/2014,,Active,No,47,5,Liverpool,5003
+1770,Emma Hall,Male,23,Marketing,Digital Marketing Manager,Master,82422,2,13,7/27/2013,,Active,Yes,16,2,Liverpool,5014
+1771,David Walker,Male,25,Operations,Operations Analyst,MBA,43861,2,11,8/14/2015,,Active,No,16,4,Liverpool,5005
+1772,Ava Thomas,Male,34,Finance,Financial Analyst,MBA,61245,4,5,1/6/2021,,Active,Yes,15,5,London,5004
+1773,Charlotte Scott,Male,24,HR,Recruitment Specialist,Bachelor,84657,2,16,2/12/2010,,Active,No,22,2,Leeds,5016
+1774,David Walker,Female,44,Operations,Operations Analyst,MBA,89298,1,4,7/13/2022,,Active,Yes,18,5,Birmingham,5004
+1775,Ethan Smith,Male,53,HR,HR Manager,Master,72949,4,15,2/26/2011,,Active,No,14,2,Birmingham,5003
+1776,Grace Johnson,Male,55,Operations,Operations Supervisor,MBA,54532,5,5,3/20/2021,,Active,No,26,1,London,5011
+1777,Sarah Jones,Female,38,HR,HR Manager,MBA,83202,1,9,7/3/2017,,Active,Yes,41,1,Leeds,5020
+1778,Grace Brown,Male,44,Sales,Sales Associate,Master,56969,3,7,5/3/2019,,Active,Yes,16,1,Liverpool,5017
+1779,Sophia Smith,Male,44,IT,Data Analyst,Bachelor,65712,5,6,9/17/2020,,Active,No,53,1,Leeds,5016
+1780,Charlotte King,Male,46,IT,Software Engineer,Bachelor,97403,1,1,8/7/2025,,Active,No,32,2,Birmingham,5014
+1781,Sophia Lewis,Male,37,HR,Recruitment Specialist,MBA,114455,1,14,1/24/2012,,Active,Yes,56,2,London,5003
+1782,Ethan Martin,Male,30,IT,Software Engineer,Master,57002,5,12,1/19/2014,,Active,No,40,1,London,5003
+1783,Mia Thomas,Female,56,HR,HR Executive,MBA,79677,3,5,2/6/2021,,Active,No,51,2,Leeds,5009
+1784,Charlotte Green,Female,56,Operations,Operations Analyst,Master,50282,2,14,5/5/2012,,Active,Yes,43,2,Birmingham,5018
+1785,Michael Johnson,Male,29,Finance,Financial Analyst,MBA,97708,4,1,4/5/2026,,Active,Yes,11,4,London,5009
+1786,David Johnson,Female,59,IT,Senior Developer,MBA,90323,4,10,9/26/2016,,Active,Yes,34,4,Liverpool,5002
+1787,Isabella Johnson,Male,35,IT,Senior Developer,Bachelor,110981,3,12,2/19/2014,,Active,Yes,48,3,Birmingham,5019
+1788,Charlotte Lewis,Male,23,Finance,Accountant,MBA,47486,1,1,4/12/2026,,Active,No,56,3,Leeds,5015
+1789,William Taylor,Female,58,Marketing,Marketing Analyst,Master,71224,2,4,9/30/2022,,Active,Yes,27,3,London,5008
+1790,William Martin,Female,43,Operations,Operations Analyst,MBA,72835,5,8,11/7/2018,,Active,Yes,17,3,Leeds,5011
+1791,John Walker,Female,33,IT,Data Analyst,Master,102941,5,6,5/18/2020,,Active,Yes,36,1,Leeds,5003
+1792,William Jackson,Female,57,Finance,Finance Manager,Master,56675,2,15,6/9/2011,,Active,Yes,19,5,London,5008
+1793,Daniel Scott,Male,24,HR,HR Executive,Bachelor,112536,2,1,5/8/2025,,Active,Yes,55,3,Birmingham,5001
+1794,Mia Wilson,Female,56,Marketing,Marketing Specialist,MBA,98171,1,15,1/2/2011,,Active,Yes,25,2,Birmingham,5019
+1795,Ava Jones,Female,48,Sales,Sales Executive,Master,119556,3,2,5/25/2024,,Active,No,36,3,Liverpool,5010
+1796,Michael Scott,Male,32,Finance,Financial Analyst,Bachelor,119827,2,15,1/1/2011,,Active,No,42,5,Leeds,5012
+1797,Michael Clark,Male,46,Operations,Operations Supervisor,Bachelor,50133,2,16,9/25/2010,,Active,No,44,1,Leeds,5002
+1798,James Scott,Female,55,Operations,Operations Analyst,Bachelor,83081,2,7,11/22/2019,,Active,No,24,4,Birmingham,5004
+1799,Mia King,Male,50,Marketing,Digital Marketing Manager,Bachelor,87486,4,7,3/13/2019,,Active,Yes,38,4,Manchester,5019
+1800,Michael Green,Male,56,HR,HR Executive,Master,84770,3,7,2/22/2019,,Active,Yes,15,4,Liverpool,5017
+1801,James Taylor,Male,58,IT,System Administrator,Bachelor,61859,1,2,3/10/2024,,Active,No,26,5,Liverpool,5004
+1802,David Jones,Male,24,IT,System Administrator,Master,86447,2,16,7/16/2010,,Active,No,54,5,Manchester,5010
+1803,Emma Johnson,Male,43,Finance,Financial Analyst,MBA,86525,4,3,4/8/2023,,Active,No,50,4,Liverpool,5010
+1804,Benjamin Young,Female,30,Marketing,Marketing Specialist,Bachelor,41020,5,12,2/11/2014,,Active,No,53,4,Liverpool,5011
+1805,Emma Thomas,Female,33,Operations,Operations Analyst,Master,84710,1,1,3/16/2026,,Active,No,28,3,Liverpool,5011
+1806,Matthew Jackson,Male,31,Sales,Sales Associate,MBA,81204,1,1,5/25/2026,,Active,No,28,2,London,5010
+1807,Ava Jackson,Female,53,IT,Data Analyst,Bachelor,76520,2,11,1/7/2015,,Active,Yes,23,5,Leeds,5006
+1808,James Smith,Male,60,Sales,Sales Manager,Bachelor,88436,2,4,2/9/2022,,Active,No,46,4,Liverpool,5017
+1809,Emma Walker,Male,51,Finance,Finance Manager,Master,74479,1,14,6/16/2012,,Active,Yes,27,1,Birmingham,5003
+1810,William Walker,Male,26,Finance,Accountant,MBA,107219,1,13,7/7/2013,,Active,No,12,4,London,5017
+1811,Sarah Smith,Female,34,Operations,Operations Manager,Bachelor,116853,4,2,10/29/2024,,Active,Yes,53,2,Birmingham,5016
+1812,James Brown,Male,53,HR,Recruitment Specialist,MBA,68074,1,5,2/21/2021,,Active,No,14,4,Leeds,5020
+1813,Grace Clark,Male,33,Sales,Sales Associate,MBA,70764,3,7,5/19/2019,,Active,No,43,2,Birmingham,5008
+1814,Mia King,Female,53,IT,System Administrator,Master,52652,2,2,2/18/2024,,Active,Yes,58,3,Liverpool,5015
+1815,Daniel Harris,Female,37,Marketing,Digital Marketing Manager,Bachelor,85557,4,7,7/13/2019,,Active,Yes,59,4,Liverpool,5020
+1816,James Lewis,Female,37,Sales,Sales Executive,MBA,82361,3,10,7/11/2016,,Active,No,36,4,Liverpool,5014
+1817,Sophia Harris,Female,38,Sales,Sales Associate,Bachelor,80437,4,10,1/8/2016,,Active,No,24,5,Manchester,5018
+1818,Grace King,Male,29,Operations,Operations Manager,MBA,42767,4,3,9/13/2023,,Active,Yes,59,3,Birmingham,5018
+1819,James Taylor,Male,25,Operations,Operations Supervisor,Master,70059,3,12,9/21/2014,,Active,Yes,33,3,Liverpool,5007
+1820,Matthew Wilson,Male,22,Sales,Sales Associate,Master,103556,1,16,6/14/2010,,Active,Yes,28,3,London,5008
+1821,Alexander Clark,Male,24,Finance,Financial Analyst,MBA,75389,1,14,10/9/2012,,Active,Yes,14,5,Liverpool,5001
+1822,Benjamin Clark,Male,56,Operations,Operations Manager,MBA,80919,3,13,5/28/2013,,Active,No,42,1,Birmingham,5009
+1823,Emily Clark,Female,34,Sales,Sales Manager,Master,52197,2,11,12/5/2015,5/22/2023,Terminated,No,45,3,Liverpool,5010
+1824,Mia King,Male,46,Sales,Sales Associate,Bachelor,99279,2,5,2/23/2021,,Active,Yes,35,2,Liverpool,5012
+1825,Michael Brown,Female,58,Sales,Sales Executive,MBA,62184,2,2,6/1/2024,,Active,No,47,2,London,5005
+1826,Sophia Johnson,Female,52,Operations,Operations Analyst,Master,93983,3,1,3/21/2026,,Active,No,19,1,Birmingham,5019
+1827,Isabella Hall,Female,22,Finance,Accountant,Master,81027,2,1,6/26/2025,,Active,No,39,4,Leeds,5018
+1828,Michael Smith,Male,28,IT,Software Engineer,MBA,55922,2,1,9/7/2025,,Active,Yes,38,1,London,5014
+1829,Isabella Lewis,Female,32,Marketing,Marketing Analyst,Bachelor,78895,1,5,10/7/2021,,Active,No,28,3,Leeds,5011
+1830,Matthew Anderson,Female,58,Marketing,Digital Marketing Manager,MBA,88660,5,13,9/21/2013,,Active,No,40,4,Manchester,5011
+1831,John Harris,Male,32,Operations,Operations Analyst,Bachelor,59706,4,1,1/14/2026,,Active,Yes,10,3,Manchester,5007
+1832,Grace Walker,Male,56,IT,Software Engineer,Bachelor,85934,5,9,6/4/2017,,Active,Yes,32,1,Manchester,5009
+1833,Grace Clark,Female,49,Operations,Operations Analyst,MBA,110912,2,1,5/11/2026,,Active,Yes,47,2,London,5007
+1834,Matthew Scott,Female,33,Finance,Accountant,Master,83274,5,4,8/23/2022,,Active,No,57,5,Liverpool,5007
+1835,Grace Jones,Male,22,HR,HR Manager,Bachelor,102320,1,12,11/9/2014,,Active,No,14,1,Manchester,5017
+1836,Matthew Wilson,Female,49,Marketing,Marketing Specialist,MBA,91543,4,6,7/31/2020,,Active,No,55,4,Birmingham,5010
+1837,Olivia Jackson,Female,55,Sales,Sales Associate,Bachelor,97310,5,3,7/31/2023,,Active,No,41,3,London,5018
+1838,Daniel Martin,Female,44,HR,Recruitment Specialist,Master,68020,5,16,7/27/2010,,Active,Yes,34,3,Manchester,5001
+1839,Benjamin White,Male,50,Finance,Finance Manager,Bachelor,88348,3,5,10/19/2021,,Active,Yes,48,3,London,5009
+1840,William Johnson,Female,47,Sales,Sales Associate,Bachelor,101709,5,1,8/7/2025,,Active,No,41,2,Liverpool,5018
+1841,Michael Taylor,Male,24,Finance,Financial Analyst,Bachelor,94994,1,16,8/25/2010,,Active,Yes,38,1,Birmingham,5004
+1842,Ethan Harris,Female,34,Marketing,Digital Marketing Manager,Bachelor,116919,3,3,10/9/2023,,Active,Yes,52,4,Liverpool,5002
+1843,David Taylor,Male,34,Operations,Operations Analyst,Bachelor,76113,5,13,4/23/2013,,Active,Yes,54,5,Liverpool,5006
+1844,Ethan Walker,Male,41,Finance,Accountant,MBA,51284,5,4,7/29/2022,,Active,No,15,1,London,5006
+1845,John Taylor,Male,33,Finance,Financial Analyst,Bachelor,89090,4,3,4/5/2023,,Active,Yes,56,2,Birmingham,5007
+1846,Olivia Jackson,Male,41,Sales,Sales Executive,MBA,81358,4,8,7/5/2018,,Active,Yes,22,3,Manchester,5006
+1847,Emily Martin,Female,38,Marketing,Digital Marketing Manager,Master,85725,5,7,11/11/2019,,Active,No,50,2,London,5019
+1848,Charlotte Martin,Female,31,Operations,Operations Supervisor,MBA,77839,2,4,10/3/2022,,Active,No,54,5,Leeds,5009
+1849,William Johnson,Male,54,HR,HR Manager,MBA,64435,4,11,10/17/2015,,Active,Yes,39,5,Birmingham,5012
+1850,Mia Smith,Female,59,Sales,Sales Executive,Master,102324,3,9,3/25/2017,,Active,No,51,1,Manchester,5012
+1851,John Walker,Female,32,IT,System Administrator,MBA,115492,4,4,4/7/2022,,Active,No,40,2,Birmingham,5012
+1852,Sophia Young,Female,52,Marketing,Marketing Specialist,Master,95822,3,8,12/31/2018,,Active,No,47,1,Manchester,5017
+1853,Benjamin Jones,Male,41,Operations,Operations Manager,MBA,83666,1,1,8/24/2025,11/13/2028,Terminated,Yes,29,2,Birmingham,5015
+1854,James Taylor,Female,32,IT,Senior Developer,Master,50534,2,16,1/7/2010,,Active,Yes,23,4,London,5008
+1855,Mia Wilson,Male,57,Finance,Finance Manager,MBA,91648,2,16,2/10/2010,,Active,No,52,4,Liverpool,5008
+1856,Michael Clark,Male,46,HR,HR Executive,Master,95652,5,9,2/20/2017,,Active,No,44,1,Birmingham,5016
+1857,Mia Martin,Male,36,Operations,Operations Analyst,MBA,40208,5,13,12/30/2013,,Active,No,14,2,Manchester,5016
+1858,Ethan Clark,Male,24,HR,Recruitment Specialist,Bachelor,95798,2,10,10/9/2016,,Active,No,29,4,Liverpool,5002
+1859,Matthew Wilson,Female,48,HR,HR Executive,Bachelor,85388,1,13,9/1/2013,,Active,No,10,2,Birmingham,5005
+1860,Alexander Lewis,Female,51,Sales,Sales Executive,Master,95703,3,6,11/26/2020,,Active,Yes,48,4,Leeds,5012
+1861,Olivia Lewis,Female,43,Operations,Operations Supervisor,Master,50486,2,8,3/8/2018,,Active,Yes,31,5,Birmingham,5007
+1862,Emma Hall,Female,49,Sales,Sales Manager,Master,46563,5,6,6/4/2020,,Active,No,26,4,Birmingham,5010
+1863,Charlotte Smith,Male,56,Finance,Finance Manager,Master,79017,1,12,1/4/2014,,Active,Yes,32,1,Leeds,5013
+1864,Michael Hall,Male,33,Sales,Sales Manager,Master,85270,4,5,12/31/2021,,Active,Yes,56,5,Leeds,5015
+1865,Grace Wilson,Male,26,Finance,Finance Manager,MBA,50323,3,8,5/12/2018,,Active,No,37,4,London,5006
+1866,Benjamin Jackson,Female,27,IT,Senior Developer,MBA,107376,5,14,8/11/2012,,Active,Yes,54,1,Birmingham,5019
+1867,Olivia Jackson,Female,35,IT,Data Analyst,MBA,92254,2,10,3/1/2016,,Active,No,27,1,Liverpool,5007
+1868,Daniel Green,Male,48,Marketing,Digital Marketing Manager,Master,52733,2,14,11/29/2012,,Active,Yes,11,3,Manchester,5003
+1869,Grace Harris,Female,60,IT,System Administrator,Master,113093,1,3,3/10/2023,,Active,No,31,3,Birmingham,5015
+1870,Olivia Clark,Male,51,Marketing,Marketing Analyst,Master,44229,5,5,3/11/2021,,Active,Yes,50,4,Leeds,5012
+1871,Ava Harris,Male,35,Marketing,Marketing Analyst,MBA,101260,1,5,11/17/2021,,Active,Yes,49,5,Manchester,5020
+1872,Ava King,Female,58,IT,System Administrator,Bachelor,89189,5,7,4/26/2019,7/29/2020,Terminated,Yes,34,5,London,5004
+1873,Olivia Taylor,Female,35,HR,Recruitment Specialist,Master,112098,4,14,6/25/2012,,Active,No,58,2,Liverpool,5020
+1874,Ethan Young,Female,42,Finance,Accountant,MBA,91402,2,2,2/20/2024,,Active,No,41,4,Birmingham,5015
+1875,Ethan Walker,Male,33,IT,Software Engineer,MBA,52887,4,10,6/20/2016,,Active,No,36,4,Manchester,5001
+1876,David Green,Male,30,Operations,Operations Supervisor,MBA,93578,1,3,11/27/2023,,Active,No,49,2,Manchester,5019
+1877,Alexander King,Female,27,Finance,Accountant,Bachelor,61152,4,16,7/6/2010,,Active,No,56,2,Manchester,5016
+1878,John Anderson,Male,42,HR,Recruitment Specialist,Master,100187,2,10,7/28/2016,,Active,No,25,2,Liverpool,5017
+1879,David Smith,Male,60,Finance,Accountant,Bachelor,93260,5,13,7/28/2013,,Active,No,34,1,Liverpool,5009
+1880,Daniel Hall,Male,60,Marketing,Digital Marketing Manager,Bachelor,78399,4,5,12/24/2021,,Active,Yes,33,4,Leeds,5015
+1881,Benjamin Wilson,Female,29,Sales,Sales Associate,Bachelor,88033,4,13,4/10/2013,,Active,No,19,2,Liverpool,5007
+1882,Daniel Hall,Female,28,Finance,Financial Analyst,Master,84884,3,2,5/26/2024,,Active,No,31,4,Birmingham,5019
+1883,Ava Smith,Female,60,Sales,Sales Executive,Master,113864,3,13,2/21/2013,,Active,No,29,2,Leeds,5010
+1884,Michael Jones,Female,50,Marketing,Digital Marketing Manager,Master,90361,3,10,8/12/2016,,Active,Yes,11,2,Leeds,5010
+1885,Matthew Young,Male,59,Sales,Sales Manager,Master,62335,3,11,10/27/2015,,Active,Yes,47,5,Birmingham,5017
+1886,Matthew Hall,Female,46,IT,Software Engineer,Master,89790,1,2,7/17/2024,,Active,Yes,31,2,Birmingham,5007
+1887,Emma Anderson,Male,31,Finance,Finance Manager,Master,100204,5,3,8/26/2023,,Active,Yes,57,5,Manchester,5007
+1888,Ethan Young,Female,24,IT,Data Analyst,Master,112520,5,2,1/19/2024,,Active,Yes,13,4,Leeds,5017
+1889,Sophia Thomas,Male,37,Finance,Accountant,MBA,99777,2,12,2/5/2014,,Active,Yes,48,3,Leeds,5009
+1890,Matthew White,Male,34,Marketing,Marketing Specialist,Bachelor,69830,2,15,6/6/2011,11/29/2013,Terminated,No,39,1,Leeds,5002
+1891,David Hall,Female,26,HR,HR Manager,Bachelor,111089,5,6,9/23/2020,,Active,Yes,48,4,Birmingham,5019
+1892,Daniel Anderson,Male,59,IT,System Administrator,Bachelor,72997,4,14,7/2/2012,,Active,No,41,2,Birmingham,5017
+1893,Isabella Thomas,Female,54,Finance,Finance Manager,Master,113566,5,2,6/22/2024,,Active,No,50,4,London,5006
+1894,Olivia Taylor,Female,22,Finance,Financial Analyst,Master,79929,1,5,6/6/2021,,Active,No,31,5,Manchester,5007
+1895,Ethan Young,Male,36,HR,HR Executive,Bachelor,79329,5,10,11/21/2016,,Active,Yes,46,2,Birmingham,5006
+1896,Olivia Harris,Male,47,HR,Recruitment Specialist,Master,118017,4,13,7/17/2013,,Active,No,24,3,Liverpool,5010
+1897,Ethan Walker,Female,31,Finance,Finance Manager,Master,113831,4,9,6/26/2017,,Active,No,10,4,London,5014
+1898,James Anderson,Female,30,IT,Senior Developer,Master,88952,1,10,2/25/2016,,Active,No,37,4,Birmingham,5018
+1899,William Wilson,Male,35,Operations,Operations Manager,Bachelor,61026,3,5,4/13/2021,,Active,No,56,5,Liverpool,5002
+1900,Alexander Johnson,Female,53,HR,HR Manager,Bachelor,84917,3,10,4/13/2016,11/8/2023,Terminated,No,38,3,London,5016
+1901,Michael Jones,Male,26,Finance,Accountant,Master,115246,2,1,6/6/2026,,Active,Yes,38,2,Birmingham,5019
+1902,Michael Brown,Female,57,Operations,Operations Supervisor,MBA,81151,3,10,7/15/2016,,Active,No,57,2,Manchester,5011
+1903,William Jackson,Female,36,IT,Data Analyst,Bachelor,55622,4,8,2/15/2018,,Active,No,35,4,London,5017
+1904,Sarah Young,Male,54,Finance,Finance Manager,MBA,104488,3,16,5/13/2010,,Active,No,50,1,London,5019
+1905,Matthew Brown,Male,57,Sales,Sales Associate,Master,119958,2,5,12/5/2021,,Active,Yes,59,4,Birmingham,5015
+1906,Benjamin Harris,Female,31,Marketing,Marketing Analyst,MBA,96675,1,9,5/30/2017,,Active,No,46,3,London,5020
+1907,Michael Jackson,Female,23,Sales,Sales Executive,MBA,82810,5,11,1/20/2015,,Active,No,51,2,Leeds,5012
+1908,Emma Smith,Male,34,HR,Recruitment Specialist,MBA,45171,2,12,8/16/2014,,Active,No,14,3,Birmingham,5008
+1909,William Thomas,Male,34,Finance,Financial Analyst,Master,43577,2,13,8/30/2013,,Active,No,17,4,London,5015
+1910,James Anderson,Male,46,Sales,Sales Manager,MBA,56338,1,6,1/9/2020,,Active,Yes,42,5,Leeds,5004
+1911,Mia Harris,Male,35,Sales,Sales Manager,Bachelor,67568,1,6,12/20/2020,,Active,No,40,3,Leeds,5004
+1912,Alexander Wilson,Female,23,Sales,Sales Manager,Master,80629,1,8,7/11/2018,,Active,No,51,3,Manchester,5003
+1913,Ethan Johnson,Female,52,Sales,Sales Executive,Bachelor,63246,5,10,2/29/2016,,Active,Yes,18,5,Manchester,5005
+1914,Ava Martin,Female,24,Sales,Sales Associate,Master,60641,4,3,5/17/2023,,Active,Yes,21,5,Manchester,5006
+1915,Ava Clark,Female,29,HR,Recruitment Specialist,Master,74757,5,16,9/3/2010,,Active,No,11,1,Birmingham,5001
+1916,Isabella Clark,Female,24,Marketing,Digital Marketing Manager,MBA,108839,2,13,3/28/2013,10/4/2014,Terminated,Yes,16,1,Birmingham,5008
+1917,Charlotte King,Male,48,Sales,Sales Manager,Bachelor,119071,1,14,7/9/2012,9/23/2018,Terminated,No,40,4,Birmingham,5005
+1918,Emma Hall,Female,56,Finance,Finance Manager,MBA,114873,2,3,10/6/2023,,Active,Yes,24,5,Manchester,5005
+1919,Ava Green,Male,27,Marketing,Marketing Specialist,Bachelor,69651,3,14,2/16/2012,,Active,Yes,56,3,Birmingham,5015
+1920,Michael Scott,Female,30,Finance,Accountant,Bachelor,90466,1,7,6/20/2019,,Active,Yes,21,1,Manchester,5002
+1921,Emily Hall,Male,32,IT,Senior Developer,Bachelor,115654,4,9,3/27/2017,,Active,No,23,4,Leeds,5009
+1922,Matthew Harris,Female,29,Marketing,Marketing Analyst,Bachelor,73460,3,10,4/7/2016,,Active,No,59,5,Liverpool,5004
+1923,Charlotte Smith,Female,55,Finance,Accountant,Bachelor,52397,2,15,6/2/2011,,Active,No,17,1,Leeds,5010
+1924,David Young,Male,44,Finance,Financial Analyst,Master,106965,2,6,2/25/2020,,Active,Yes,53,2,London,5007
+1925,Matthew Young,Female,55,Operations,Operations Manager,MBA,87534,5,13,5/28/2013,,Active,Yes,54,5,Manchester,5012
+1926,Grace Thomas,Male,28,Marketing,Digital Marketing Manager,Bachelor,110886,5,13,9/18/2013,,Active,No,22,3,London,5013
+1927,Daniel Harris,Female,46,Operations,Operations Manager,MBA,79320,1,7,6/13/2019,,Active,Yes,26,5,Birmingham,5007
+1928,Olivia Thomas,Male,25,IT,System Administrator,Bachelor,94920,4,13,2/23/2013,,Active,Yes,25,3,London,5008
+1929,Benjamin Jones,Female,30,IT,Software Engineer,Master,58665,3,14,10/8/2012,,Active,No,10,1,Leeds,5010
+1930,Ava Wilson,Male,60,IT,System Administrator,Bachelor,49227,3,11,3/18/2015,,Active,No,12,4,Birmingham,5004
+1931,Emily White,Female,49,Operations,Operations Manager,MBA,53506,1,13,10/11/2013,,Active,No,25,4,Liverpool,5014
+1932,William Young,Male,28,Finance,Finance Manager,Master,72931,3,1,3/29/2026,,Active,Yes,10,1,Liverpool,5008
+1933,Emma Hall,Female,36,Operations,Operations Supervisor,MBA,114136,4,7,9/24/2019,,Active,No,12,5,London,5019
+1934,Mia Scott,Male,58,Sales,Sales Associate,MBA,119142,4,14,8/20/2012,4/23/2016,Terminated,No,55,1,Birmingham,5015
+1935,Charlotte Smith,Female,58,Operations,Operations Manager,MBA,63689,1,16,11/2/2010,12/14/2020,Terminated,No,16,3,Liverpool,5001
+1936,Sophia Jackson,Female,38,Finance,Finance Manager,Bachelor,82534,4,1,4/27/2025,,Active,No,59,2,Manchester,5018
+1937,David Harris,Female,47,Finance,Finance Manager,MBA,110547,2,13,11/10/2013,,Active,No,29,1,London,5013
+1938,James Jackson,Female,53,Marketing,Digital Marketing Manager,Master,85953,3,12,3/6/2014,,Active,No,33,2,Manchester,5011
+1939,Matthew King,Male,29,HR,HR Executive,MBA,110550,2,3,1/19/2023,,Active,No,49,1,Manchester,5003
+1940,Michael Harris,Male,60,Marketing,Digital Marketing Manager,Master,92003,2,7,1/28/2019,,Active,No,16,3,Leeds,5019
+1941,Sophia King,Male,42,HR,HR Manager,MBA,75885,1,7,12/5/2019,,Active,No,24,2,Manchester,5008
+1942,John Green,Female,35,HR,HR Executive,Master,94332,5,16,4/12/2010,,Active,Yes,36,2,Leeds,5019
+1943,Mia Jackson,Female,58,IT,System Administrator,Master,87777,2,11,11/13/2015,,Active,No,44,3,London,5005
+1944,Matthew Hall,Female,37,Operations,Operations Supervisor,Master,53737,5,4,12/26/2022,,Active,Yes,56,3,Leeds,5008
+1945,Daniel Hall,Female,39,Operations,Operations Supervisor,Master,48474,2,15,3/12/2011,,Active,Yes,45,4,Leeds,5002
+1946,Mia Brown,Female,52,Marketing,Digital Marketing Manager,Master,114678,3,13,4/26/2013,,Active,Yes,55,5,Liverpool,5014
+1947,Isabella White,Male,47,HR,HR Executive,Bachelor,114692,5,2,11/4/2024,,Active,No,19,5,Leeds,5011
+1948,David Green,Male,25,Marketing,Marketing Specialist,MBA,94225,2,8,1/14/2018,,Active,Yes,25,5,Manchester,5006
+1949,Emma Clark,Male,53,Marketing,Digital Marketing Manager,MBA,90783,4,14,9/5/2012,,Active,No,54,4,Manchester,5011
+1950,Charlotte Jackson,Male,28,Finance,Finance Manager,Bachelor,64191,3,9,12/19/2017,,Active,No,22,2,Birmingham,5003
+1951,Grace Johnson,Female,50,Sales,Sales Associate,Bachelor,88909,1,5,10/1/2021,,Active,Yes,10,5,London,5001
+1952,Benjamin Scott,Female,46,Finance,Finance Manager,Bachelor,62595,2,16,8/15/2010,,Active,No,21,5,Manchester,5012
+1953,Daniel Taylor,Male,31,Operations,Operations Supervisor,Bachelor,98340,1,8,5/24/2018,,Active,Yes,44,1,Birmingham,5010
+1954,Olivia Wilson,Male,44,Marketing,Marketing Analyst,Bachelor,119102,2,12,1/17/2014,,Active,No,39,5,Liverpool,5015
+1955,Michael Thomas,Male,57,Sales,Sales Manager,Bachelor,92990,1,9,8/3/2017,,Active,No,13,4,Leeds,5004
+1956,Isabella Young,Male,42,Operations,Operations Analyst,MBA,66336,3,4,8/18/2022,,Active,No,18,4,Manchester,5010
+1957,John Hall,Female,47,IT,Data Analyst,Master,113564,4,8,6/16/2018,,Active,No,29,4,Birmingham,5002
+1958,Benjamin King,Male,34,Sales,Sales Executive,MBA,81111,1,10,11/20/2016,,Active,Yes,13,3,Liverpool,5007
+1959,Matthew Young,Female,56,Sales,Sales Executive,MBA,88604,1,1,5/6/2025,,Active,Yes,16,4,Manchester,5008
+1960,Benjamin Green,Female,26,Marketing,Marketing Specialist,Bachelor,90002,2,12,7/26/2014,,Active,Yes,28,1,Manchester,5011
+1961,Sarah Jones,Male,46,HR,HR Manager,MBA,72266,5,8,5/4/2018,11/5/2023,Terminated,No,37,5,Birmingham,5007
+1962,Charlotte Clark,Female,48,Marketing,Marketing Analyst,Bachelor,103991,3,16,3/25/2010,,Active,Yes,50,4,London,5015
+1963,Olivia Hall,Male,36,Sales,Sales Executive,Bachelor,110377,3,2,4/20/2024,,Active,Yes,57,3,Liverpool,5010
+1964,Emma Clark,Female,40,Operations,Operations Manager,Bachelor,112712,4,11,11/13/2015,,Active,Yes,18,5,London,5016
+1965,Alexander Taylor,Female,28,Sales,Sales Executive,MBA,48834,2,11,2/17/2015,,Active,No,49,3,Liverpool,5005
+1966,James Anderson,Female,60,Sales,Sales Associate,Master,45735,5,2,11/13/2024,6/19/2034,Terminated,Yes,19,3,Birmingham,5006
+1967,Alexander Jones,Female,51,HR,HR Executive,MBA,48342,2,2,6/12/2024,,Active,Yes,50,2,Birmingham,5015
+1968,Ava King,Male,50,Sales,Sales Executive,Bachelor,111712,3,11,7/7/2015,,Active,Yes,17,1,Liverpool,5017
+1969,Michael Wilson,Male,32,Marketing,Digital Marketing Manager,Bachelor,40773,4,9,3/20/2017,,Active,Yes,46,1,Liverpool,5019
+1970,David Smith,Male,36,Marketing,Digital Marketing Manager,Master,114906,4,16,10/16/2010,,Active,No,53,5,Liverpool,5015
+1971,Daniel Hall,Male,53,Operations,Operations Manager,Master,110314,3,11,8/11/2015,,Active,Yes,19,3,Manchester,5013
+1972,Ava Jones,Female,32,Finance,Financial Analyst,Master,93788,5,16,6/21/2010,,Active,Yes,35,2,Birmingham,5007
+1973,Daniel Clark,Female,48,IT,System Administrator,Master,84276,3,6,5/1/2020,,Active,No,18,5,Manchester,5008
+1974,Grace Martin,Male,34,Operations,Operations Analyst,MBA,93504,3,12,5/14/2014,7/18/2023,Terminated,No,23,4,Manchester,5016
+1975,Grace Lewis,Male,56,Marketing,Marketing Specialist,Bachelor,68465,3,6,2/23/2020,,Active,Yes,52,4,Leeds,5014
+1976,Benjamin Taylor,Male,50,Sales,Sales Manager,MBA,113841,2,1,7/25/2025,,Active,No,46,2,Manchester,5014
+1977,Emily Harris,Female,51,HR,Recruitment Specialist,MBA,109545,1,14,12/5/2012,,Active,Yes,60,1,London,5001
+1978,Mia Anderson,Male,25,Finance,Accountant,Bachelor,67919,3,14,1/7/2012,,Active,Yes,33,5,Birmingham,5019
+1979,Ava Wilson,Female,52,Finance,Accountant,Bachelor,59925,2,1,10/12/2025,,Active,No,17,5,Leeds,5014
+1980,William Thomas,Male,57,Operations,Operations Manager,MBA,59221,4,2,2/7/2024,,Active,Yes,58,1,Manchester,5013
+1981,Benjamin Martin,Female,46,IT,System Administrator,MBA,114961,2,13,10/28/2013,,Active,No,11,4,Leeds,5012
+1982,Grace White,Female,27,Finance,Accountant,Master,59593,1,15,7/19/2011,,Active,Yes,50,3,Birmingham,5003
+1983,Benjamin Lewis,Female,60,IT,Software Engineer,Master,73123,2,16,5/11/2010,,Active,No,43,1,Liverpool,5011
+1984,William Walker,Male,25,Marketing,Marketing Analyst,Master,45302,3,11,5/11/2015,,Active,No,52,1,Birmingham,5018
+1985,John White,Male,30,Operations,Operations Analyst,Bachelor,101619,4,16,3/29/2010,,Active,No,12,3,Liverpool,5011
+1986,Michael Martin,Female,54,IT,Senior Developer,MBA,65284,4,7,2/18/2019,,Active,No,27,1,Liverpool,5003
+1987,Emma Thomas,Female,54,Sales,Sales Executive,Bachelor,88940,1,16,7/8/2010,,Active,Yes,46,2,London,5003
+1988,Grace Brown,Male,22,Marketing,Marketing Specialist,MBA,100393,3,9,8/26/2017,,Active,Yes,49,1,London,5005
+1989,David Smith,Male,27,HR,HR Executive,MBA,70549,2,14,1/22/2012,,Active,Yes,55,1,Liverpool,5011
+1990,Olivia Hall,Male,52,HR,HR Executive,MBA,117569,1,1,11/19/2025,9/2/2033,Terminated,No,21,5,London,5003
+1991,Benjamin Anderson,Male,34,Finance,Accountant,Bachelor,49932,2,13,3/24/2013,,Active,Yes,30,2,Manchester,5013
+1992,James Lewis,Female,60,IT,Senior Developer,Master,71558,5,5,5/13/2021,,Active,Yes,51,3,Birmingham,5006
+1993,Sarah Green,Male,25,Sales,Sales Manager,Bachelor,98449,1,5,1/29/2021,,Active,Yes,30,5,Birmingham,5020
+1994,Daniel Martin,Male,58,Finance,Accountant,Master,88554,4,1,4/23/2026,,Active,No,58,4,Birmingham,5018
+1995,Mia Lewis,Male,36,Operations,Operations Analyst,Master,82515,4,13,10/29/2013,,Active,No,39,4,Manchester,5005
+1996,Alexander Jones,Female,48,Sales,Sales Manager,Master,41828,4,13,2/16/2013,,Active,Yes,19,5,Manchester,5007
+1997,Ethan Anderson,Male,23,IT,Data Analyst,Master,91410,2,6,8/4/2020,,Active,No,45,3,Manchester,5007
+1998,Olivia Hall,Female,60,Marketing,Digital Marketing Manager,Bachelor,86316,1,5,3/12/2021,,Active,Yes,30,4,Leeds,5010
+1999,Charlotte Hall,Male,37,Operations,Operations Manager,Master,60788,3,5,1/31/2021,,Active,No,53,5,Liverpool,5020
+2000,Mia Jones,Male,60,HR,HR Executive,MBA,102065,1,5,11/17/2021,,Active,Yes,38,3,Liverpool,5008
